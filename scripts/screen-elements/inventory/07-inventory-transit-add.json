@@ -1,0 +1,247 @@
+{
+  "screenName": "Inventory Transit Add",
+  "screenNumber": 7,
+  "url": "https://lbscsv2react.accozen.co.in/v2/#/inventory/inventorytransit/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/inventory/inventorytransit/1/add",
+  "verifiedBeta2": true,
+  "pageTitle": "LBSCS",
+  "extractedAt": "2026-12-08T10:19:39.854Z",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Inventory Transit Add",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Inventory Transit Add' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Date *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Date *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "From Cost Center*",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'From Cost Center*' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Type*",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Type*' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Comments",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Comments' })"
+    }
+  ],
+  "tableHeaders": [
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "S.No",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'S.No' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Name",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Name' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Qty",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Qty' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "UOM",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'UOM' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader')"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open drawer",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open drawer' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open more menu",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open more menu' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Year",
+      "id": ":rs4:-year",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Year' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Month",
+      "id": ":rs4:-month",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Month' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Day",
+      "id": ":rs4:-day",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Day' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Choose date, selected date is Dec 8, 2026",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Choose date, selected date is Dec 8, 2026' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "Select Cost Center",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Select Cost Center' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "Select Type",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Select Type' })"
+    },
+    {
+      "tag": "textarea",
+      "role": "textbox",
+      "name": "Comments",
+      "placeholder": "Comments",
+      "id": "text-field-comments",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox', { name: 'Comments' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "Product Name",
+      "placeholder": "Product Name",
+      "id": "autocomplete-product_name",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Product Name' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "textbox",
+      "name": "Qty",
+      "placeholder": "Qty",
+      "id": "text-field-qty",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox', { name: 'Qty' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "Uom Details...",
+      "placeholder": "Uom Details...",
+      "id": "autocomplete-uom_id",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Uom Details...' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Add More",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Add More' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "RESET",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "SAVE",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "context": "Row action menu trigger (1 per table row; 1 visible buttons)",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('row').getByRole('button')"
+    }
+  ],
+  "toasts": []
+}

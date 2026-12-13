@@ -1,0 +1,346 @@
+{
+  "id": "coa-add",
+  "screenName": "CoA Add",
+  "group": "Chart of Accounts",
+  "type": "add",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/expense/generalledger/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/expense/generalledger/1/add",
+  "status": "OK",
+  "issues": [
+    "Empty SAVE showed no inline or toast validation text"
+  ],
+  "dom": {
+    "found": true,
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/expense/generalledger/1/add",
+    "pageTitle": "LBSCS",
+    "breadcrumbText": "",
+    "bodyTextLength": 872,
+    "headings": [
+      {
+        "tag": "h6",
+        "text": "General Ledger Add"
+      },
+      {
+        "tag": "h6",
+        "text": "Code"
+      },
+      {
+        "tag": "h6",
+        "text": "Account Type *"
+      },
+      {
+        "tag": "h6",
+        "text": "Name *"
+      },
+      {
+        "tag": "h6",
+        "text": "Parent Ledger *"
+      },
+      {
+        "tag": "h6",
+        "text": "How do account types affect your reports?"
+      },
+      {
+        "tag": "h6",
+        "text": "Profit & Loss"
+      },
+      {
+        "tag": "h6",
+        "text": "Balance Sheet"
+      }
+    ],
+    "tabs": [],
+    "tableHeaders": [],
+    "paginationText": "",
+    "interactiveControls": [
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "BACK",
+        "labelText": "",
+        "nearestHeading": "General Ledger Add",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "BACK",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "inputType": "number",
+        "name": "Enter Code",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter Code",
+        "testId": "",
+        "stableId": "text-field-code",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Enter Code' })"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Select or search account",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Select or search account",
+        "testId": "",
+        "stableId": "autocomplete-account_type_id",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Select or search account' })"
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "inputType": "text",
+        "name": "Enter Name",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter Name",
+        "testId": "",
+        "stableId": "text-field-name",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter Name' })"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Select Parent Ledger",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Select Parent Ledger",
+        "testId": "",
+        "stableId": "autocomplete-parent_ledger_id_level1",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": true,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Select Parent Ledger' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "RESET",
+        "labelText": "",
+        "nearestHeading": "Code",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "RESET",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "SAVE",
+        "labelText": "",
+        "nearestHeading": "Code",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "SAVE",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+      }
+    ],
+    "dateGroups": [],
+    "toasts": [],
+    "hasMain": true
+  },
+  "viewFields": [],
+  "dropdowns": [
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Select or search account",
+      "nearestHeading": "Account Type *",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "Other Expense",
+          "disabled": false
+        },
+        {
+          "text": "Cost Of Goods Sold",
+          "disabled": false
+        },
+        {
+          "text": "Expense",
+          "disabled": false
+        },
+        {
+          "text": "Other Income",
+          "disabled": false
+        },
+        {
+          "text": "Income",
+          "disabled": false
+        },
+        {
+          "text": "Equity",
+          "disabled": false
+        },
+        {
+          "text": "Deferred Tax Liability",
+          "disabled": false
+        },
+        {
+          "text": "Tax Payable",
+          "disabled": false
+        },
+        {
+          "text": "Payable Overseas",
+          "disabled": false
+        },
+        {
+          "text": "Other Liability Accounts",
+          "disabled": false
+        },
+        {
+          "text": "Non Current Liability",
+          "disabled": false
+        },
+        {
+          "text": "Credit Card",
+          "disabled": false
+        },
+        {
+          "text": "Other Current Liability",
+          "disabled": false
+        },
+        {
+          "text": "Deferred Tax Asset",
+          "disabled": false
+        },
+        {
+          "text": "Non Current Asset",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 24,
+      "hasMore": true
+    }
+  ],
+  "listExtras": null,
+  "conditionalProbes": [],
+  "inputAnomalies": [
+    {
+      "field": "Enter Code",
+      "type": "number",
+      "issue": "Numeric field stripped negative sign (\"-5\" became \"5\")"
+    }
+  ],
+  "emptySaveValidation": {
+    "tested": true,
+    "urlAfterSave": "https://lbscsv2react.accozen.co.in/v2/#/expense/generalledger/1/add",
+    "toasts": [],
+    "inlineErrors": [],
+    "invalidFields": [
+      {
+        "field": "Select or search account",
+        "message": ""
+      },
+      {
+        "field": "Enter Name",
+        "message": ""
+      },
+      {
+        "field": "Select Parent Ledger",
+        "message": ""
+      }
+    ]
+  },
+  "screenshotPath": "scripts/extraction/output/screenshots/bank-cash/coa-add.png"
+}

@@ -1,0 +1,496 @@
+{
+  "id": "purchase-payment-return-add",
+  "screenName": "Purchase Payment Return Add",
+  "group": "Purchase Payment Return",
+  "type": "add",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchasepaymentreturn/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchasepaymentreturn/1/add",
+  "verifiedBeta2": true,
+  "extractedAt": "2026-12-10T11:34:55.490Z",
+  "pageTitle": "Purchase | LBSCS",
+  "breadcrumbText": "",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Purchase Payment Return Add",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Purchase Payment Return Add' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Advance*",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Advance*' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Refund Date *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Refund Date *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Balance Amount *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Balance Amount *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Amount *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Amount *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Accounts*",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Accounts*' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Payment Mode*",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Payment Mode*' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Description",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Description' })"
+    }
+  ],
+  "tableHeaders": [],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "nearestHeading": "Purchase Payment Return Add",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "",
+      "nearestHeading": "Advance*",
+      "value": "Select Advance / DebitNote",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Year",
+      "nearestHeading": "Refund Date *",
+      "stableId": ":r4b:-year",
+      "groupLabel": "Refund Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Refund Date *' }).getByRole('spinbutton', { name: 'Year' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Month",
+      "nearestHeading": "Refund Date *",
+      "stableId": ":r4b:-month",
+      "groupLabel": "Refund Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Refund Date *' }).getByRole('spinbutton', { name: 'Month' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Day",
+      "nearestHeading": "Refund Date *",
+      "stableId": ":r4b:-day",
+      "groupLabel": "Refund Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Refund Date *' }).getByRole('spinbutton', { name: 'Day' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Choose date",
+      "nearestHeading": "Refund Date *",
+      "groupLabel": "Refund Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Refund Date *' }).getByRole('button', { name: 'Choose date' })"
+    },
+    {
+      "tag": "input",
+      "inputType": "number",
+      "role": "spinbutton",
+      "name": "Balance Amount",
+      "nearestHeading": "Balance Amount *",
+      "placeholder": "Balance Amount",
+      "stableId": "text-field-credit",
+      "value": "",
+      "required": true,
+      "disabled": true,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Balance Amount' })"
+    },
+    {
+      "tag": "input",
+      "inputType": "number",
+      "role": "spinbutton",
+      "name": "Amount",
+      "nearestHeading": "Amount *",
+      "placeholder": "Amount",
+      "stableId": "text-field-amount",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Amount' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "",
+      "nearestHeading": "Accounts*",
+      "value": "Select Accounts",
+      "required": true,
+      "disabled": true,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "",
+      "nearestHeading": "Payment Mode*",
+      "value": "Select Payment Mode",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+    },
+    {
+      "tag": "textarea",
+      "role": "textbox",
+      "name": "Comments",
+      "nearestHeading": "Description",
+      "placeholder": "Comments",
+      "stableId": "text-field-comments",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('textbox', { name: 'Comments' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "RESET",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "SAVE",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+    }
+  ],
+  "dateGroups": [
+    {
+      "groupLabel": "Refund Date *",
+      "valueText": "YYYY/ MM/ DD ​",
+      "parts": [
+        {
+          "name": "Year",
+          "value": "YYYY",
+          "locatorHint": "page.getByRole('group', { name: 'Refund Date *' }).getByRole('spinbutton', { name: 'Year' })"
+        },
+        {
+          "name": "Month",
+          "value": "MM",
+          "locatorHint": "page.getByRole('group', { name: 'Refund Date *' }).getByRole('spinbutton', { name: 'Month' })"
+        },
+        {
+          "name": "Day",
+          "value": "DD",
+          "locatorHint": "page.getByRole('group', { name: 'Refund Date *' }).getByRole('spinbutton', { name: 'Day' })"
+        }
+      ]
+    }
+  ],
+  "toasts": [],
+  "notes": [],
+  "dropdowns": [
+    {
+      "kind": "mui-select",
+      "name": "Advance*",
+      "nearestHeading": "Advance*",
+      "stableId": "",
+      "currentValue": "Select Advance / DebitNote",
+      "first10Options": [
+        {
+          "text": "Select",
+          "disabled": true
+        },
+        {
+          "text": "Kannan - 25000.00 (Advance)",
+          "disabled": false
+        },
+        {
+          "text": "Kannan - 25000.00 (Advance)",
+          "disabled": false
+        },
+        {
+          "text": "Kannan - 25000.00 (Advance)",
+          "disabled": false
+        },
+        {
+          "text": "Kannan - 25000.00 (Advance)",
+          "disabled": false
+        },
+        {
+          "text": "Kannan - 25000.00 (Advance)",
+          "disabled": false
+        },
+        {
+          "text": "Kannan - 25000.00 (Advance)",
+          "disabled": false
+        },
+        {
+          "text": "Kannan - 25000.00 (Advance)",
+          "disabled": false
+        },
+        {
+          "text": "Kannan - 25000.00 (Advance)",
+          "disabled": false
+        },
+        {
+          "text": "Kannan - 25000.00 (Advance)",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 50,
+      "hasMoreThan10": true
+    },
+    {
+      "kind": "mui-select",
+      "name": "Payment Mode*",
+      "nearestHeading": "Payment Mode*",
+      "stableId": "",
+      "currentValue": "Select Payment Mode",
+      "first10Options": [
+        {
+          "text": "Select",
+          "disabled": true
+        },
+        {
+          "text": "QR Code / UPI",
+          "disabled": false
+        },
+        {
+          "text": "Cheque",
+          "disabled": false
+        },
+        {
+          "text": "Cash",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 4,
+      "hasMoreThan10": false
+    }
+  ],
+  "conditionalObservations": {},
+  "vendorDependentObservations": {
+    "tested": false,
+    "reason": "No Bill From / Supplier / Vendor combobox detected on initial load."
+  },
+  "saveValidation": {
+    "tested": true,
+    "mode": "empty-form",
+    "clearedFields": [],
+    "beforeUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchasepaymentreturn/1/add",
+    "afterUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchasepaymentreturn/1/add",
+    "navigatedAway": false,
+    "unexpectedSaveSuccess": false,
+    "toasts": [],
+    "inlineErrors": [],
+    "invalidFields": [
+      {
+        "field": "Balance Amount",
+        "message": ""
+      },
+      {
+        "field": "Amount",
+        "message": ""
+      }
+    ]
+  },
+  "inputProbes": [
+    {
+      "label": "Advance*",
+      "declaredType": "text",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        }
+      ]
+    },
+    {
+      "label": "Refund Date *",
+      "declaredType": "text",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        }
+      ]
+    },
+    {
+      "label": "Amount",
+      "declaredType": "number",
+      "stableId": "text-field-amount",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "5",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        }
+      ]
+    },
+    {
+      "label": "Payment Mode*",
+      "declaredType": "text",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        }
+      ]
+    }
+  ]
+}

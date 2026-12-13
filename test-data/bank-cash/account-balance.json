@@ -1,0 +1,15 @@
+{
+  "positive": {
+    "expectedHeaders": ["ACCOUNT", "BALANCE"],
+    "inrAccountPrefix": "QA_BAL_INR_",
+    "usdAccountPrefix": "QA_BAL_USD_",
+    "initialBalance": "5000.00",
+    "expenseAmount": "250.50",
+    "transferAmount": "100.00",
+    "journalAmount": "75.25",
+    "coaPrefix": "QA_BAL_COA_"
+  },
+  "negative": {
+    "nonExistentSearch": "ZZZ_NONEXISTENT_BAL_999999"
+  }
+}

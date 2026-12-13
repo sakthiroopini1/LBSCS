@@ -1,0 +1,24 @@
+{
+  "positive": {
+    "name": "QA Annual Maintenance",
+    "skuPrefix": "QA-SRV-",
+    "hsnCode": "9987",
+    "salesPrice": "500.00",
+    "purchasePrice": "300.00",
+    "uom": "PCS"
+  },
+  "edit": {
+    "updatedName": "QA Annual Maintenance Updated",
+    "updatedSalesPrice": "550.00"
+  },
+  "negative": {
+    "nonNumericPrice": "abc!@#",
+    "negativePrice": "-10",
+    "nonExistentSearch": "ZZZ_NO_SUCH_SERVICE_999"
+  },
+  "edge": {
+    "spacedName": "  QA Spaced Service  ",
+    "specialCharsName": "Srv_@#$_100%",
+    "longText": "LongServiceName_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890"
+  }
+}

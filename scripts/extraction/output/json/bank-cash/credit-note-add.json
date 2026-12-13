@@ -1,0 +1,493 @@
+{
+  "id": "credit-note-add",
+  "screenName": "Credit Note Add",
+  "group": "Credit Note",
+  "type": "add",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/expense/creditnote/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/expense/creditnote/1/add",
+  "status": "OK",
+  "issues": [
+    "Empty SAVE showed no inline or toast validation text"
+  ],
+  "dom": {
+    "found": true,
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/expense/creditnote/1/add",
+    "pageTitle": "LBSCS",
+    "breadcrumbText": "",
+    "bodyTextLength": 555,
+    "headings": [
+      {
+        "tag": "h6",
+        "text": "Credit Note Add"
+      },
+      {
+        "tag": "h6",
+        "text": "Customer Name *"
+      },
+      {
+        "tag": "h6",
+        "text": "Prefix"
+      },
+      {
+        "tag": "h6",
+        "text": "Payment Date *"
+      },
+      {
+        "tag": "h6",
+        "text": "Amount *"
+      },
+      {
+        "tag": "h6",
+        "text": "Comments"
+      },
+      {
+        "tag": "h6",
+        "text": "Pending Invoice"
+      }
+    ],
+    "tabs": [],
+    "tableHeaders": [
+      "Purchase Invoice Date",
+      "Code",
+      "Amount"
+    ],
+    "paginationText": "",
+    "interactiveControls": [
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "BACK",
+        "labelText": "",
+        "nearestHeading": "Credit Note Add",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "BACK",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "autocomplete-voucher_no",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('#autocomplete-voucher_no')"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "--None--",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "span",
+        "role": "spinbutton",
+        "inputType": "",
+        "name": "Year",
+        "labelText": "Year",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": ":r45:-year",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "2026",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Year' })"
+      },
+      {
+        "tag": "span",
+        "role": "spinbutton",
+        "inputType": "",
+        "name": "Month",
+        "labelText": "Month",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": ":r45:-month",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "12",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Month' })"
+      },
+      {
+        "tag": "span",
+        "role": "spinbutton",
+        "inputType": "",
+        "name": "Day",
+        "labelText": "Day",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": ":r45:-day",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "12",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Day' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "Choose date, selected date is Dec 12, 2026",
+        "labelText": "Choose date, selected date is Dec 12, 2026",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'Choose date, selected date is Dec 12, 2026' })"
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "inputType": "number",
+        "name": "Enter the Amount",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter the Amount",
+        "testId": "",
+        "stableId": "text-field-amount",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Enter the Amount' })"
+      },
+      {
+        "tag": "textarea",
+        "role": "textbox",
+        "inputType": "textarea",
+        "name": "Enter Comments",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter Comments",
+        "testId": "",
+        "stableId": "text-field-comments",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter Comments' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "RESET",
+        "labelText": "",
+        "nearestHeading": "Customer Name *",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "RESET",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "SAVE",
+        "labelText": "",
+        "nearestHeading": "Customer Name *",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "SAVE",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+      }
+    ],
+    "dateGroups": [
+      {
+        "groupLabel": "",
+        "required": false
+      }
+    ],
+    "toasts": [],
+    "hasMain": true
+  },
+  "viewFields": [],
+  "dropdowns": [
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Customer Name *",
+      "nearestHeading": "Customer Name *",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "XM-01 | Sales Invoice -> Payment -> Inventory | Customer | created by automation XM-01 Cust 0360978370 83 9360978401 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "XM-01 | Sales Invoice -> Payment -> Inventory | Customer | created by automation XM-01 Cust 0327487230 82 9327487201 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU130 Edit Seed Customer 81 9009690801 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU130 Edit Seed Customer 80 9004332301 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU048 Email Whatsapp 79 9999999002 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "Double Click Edit Co CU130 Edit Seed Customer 78 9996565307 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "Max Data Enterprises CU124 Max Data 2 9994926002 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU039 Secondary Phone 77 9994321515 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU105 Purchase Only 76 9995172306 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU038 Primary Phone 75 9994321515 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU104 Sales Only 74 9993211905 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU027 Future DOB 73 9991920113 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU025 Past DOB 72 9990342612 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU096 Same Address 71 9990049603 Sivakasi 626123",
+          "disabled": false
+        },
+        {
+          "text": "CU087 Fin Cust 70 9989917904 Sivakasi",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 64,
+      "hasMore": true
+    },
+    {
+      "kind": "mui-select",
+      "name": "Prefix",
+      "nearestHeading": "Prefix",
+      "currentValue": "--None--",
+      "options": [
+        {
+          "text": "--None--",
+          "disabled": true
+        },
+        {
+          "text": "SVA/24-",
+          "disabled": false
+        },
+        {
+          "text": "FW",
+          "disabled": false
+        },
+        {
+          "text": "EST",
+          "disabled": false
+        },
+        {
+          "text": "EST/19-",
+          "disabled": false
+        },
+        {
+          "text": "EST/20-",
+          "disabled": false
+        },
+        {
+          "text": "FW/20-",
+          "disabled": false
+        },
+        {
+          "text": "FW/24-",
+          "disabled": false
+        },
+        {
+          "text": "EMU",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 9,
+      "hasMore": false
+    }
+  ],
+  "listExtras": null,
+  "conditionalProbes": [],
+  "inputAnomalies": [
+    {
+      "field": "Enter the Amount",
+      "type": "number",
+      "issue": "Numeric field stripped negative sign (\"-5\" became \"5\")"
+    }
+  ],
+  "emptySaveValidation": {
+    "tested": true,
+    "urlAfterSave": "https://lbscsv2react.accozen.co.in/v2/#/expense/creditnote/1/add",
+    "toasts": [],
+    "inlineErrors": [],
+    "invalidFields": [
+      {
+        "field": "Enter the Amount",
+        "message": ""
+      }
+    ]
+  },
+  "screenshotPath": "scripts/extraction/output/screenshots/bank-cash/credit-note-add.png"
+}

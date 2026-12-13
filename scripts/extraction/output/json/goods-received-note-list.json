@@ -1,0 +1,445 @@
+{
+  "id": "goods-received-note-list",
+  "screenName": "Goods Received Note List",
+  "group": "Goods Received Note",
+  "type": "list",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/goodsReceivedNote/list/page/1",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/goodsReceivedNote/list/page/1",
+  "verifiedBeta2": true,
+  "extractedAt": "2026-12-10T11:35:10.555Z",
+  "pageTitle": "Goods Received Note | LBSCS",
+  "breadcrumbText": "Goods Received Note",
+  "headings": [],
+  "tableHeaders": [
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "ID",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'ID' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "DATE",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'DATE' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "COMPANY NAME",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'COMPANY NAME' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "CUSTOMER NAME",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'CUSTOMER NAME' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "COST CENTER",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'COST CENTER' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "PRODUCTS",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PRODUCTS' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "PACK SIZE",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PACK SIZE' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "UOM",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'UOM' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "DELIVERED QUANTITY",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'DELIVERED QUANTITY' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "ACTION",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'ACTION' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Search",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'Search' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "+ Add New",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: '+ Add New' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Columns",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'Columns' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "",
+      "value": "50",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "context": "Row action menu trigger (1 per table row; 3 visible buttons)",
+      "disabled": false,
+      "section": "main_content",
+      "locatorStrategy": "row-action",
+      "locatorHint": "page.getByRole('row').getByRole('button').last()"
+    }
+  ],
+  "dateGroups": [],
+  "toasts": [],
+  "notes": [],
+  "expandedPanels": {
+    "searchFilterPanel": {
+      "trigger": "page.getByRole('button', { name: 'Search' }).first()",
+      "interactiveControls": [
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Search",
+          "value": "",
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "main_content",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('button', { name: 'Search' })"
+        }
+      ]
+    },
+    "columnsPanel": {
+      "trigger": "page.getByRole('button', { name: 'Columns' })",
+      "interactiveControls": [
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "value": "",
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "css",
+          "locatorHint": "page.locator('button.MuiButtonBase-root.MuiIconButton-root')"
+        },
+        {
+          "tag": "input",
+          "inputType": "search",
+          "role": "searchbox",
+          "name": "Search",
+          "placeholder": "Search",
+          "value": "",
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('searchbox', { name: 'Search' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "ID",
+          "nameAttr": "id",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'ID' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "DATE",
+          "nearestHeading": "ID",
+          "nameAttr": "date",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'DATE' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "COMPANY NAME",
+          "nearestHeading": "ID",
+          "nameAttr": "company_name",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'COMPANY NAME' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "CUSTOMER NAME",
+          "nearestHeading": "ID",
+          "nameAttr": "customer_name",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'CUSTOMER NAME' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "COST CENTER",
+          "nearestHeading": "ID",
+          "nameAttr": "branch_name",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'COST CENTER' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "PRODUCTS",
+          "nearestHeading": "ID",
+          "nameAttr": "product_name",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'PRODUCTS' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "PACK SIZE",
+          "nearestHeading": "ID",
+          "nameAttr": "pack_size",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'PACK SIZE' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "UOM",
+          "nearestHeading": "ID",
+          "nameAttr": "uom",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'UOM' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "DELIVERED QUANTITY",
+          "nearestHeading": "ID",
+          "nameAttr": "qty",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'DELIVERED QUANTITY' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "ACTION",
+          "nearestHeading": "ID",
+          "nameAttr": "action",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'ACTION' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "Show/Hide All",
+          "nameAttr": "Show/Hide All",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'Show/Hide All' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Reset",
+          "nearestHeading": "Show/Hide All",
+          "value": "",
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('button', { name: 'Reset' })"
+        }
+      ]
+    },
+    "rowActionMenu": {
+      "trigger": "Row action button in ACTION column",
+      "interactiveControls": [
+        {
+          "tag": "a",
+          "role": "menuitem",
+          "name": "View",
+          "locatorHint": "page.getByRole('menuitem', { name: 'View' })"
+        },
+        {
+          "tag": "a",
+          "role": "menuitem",
+          "name": "Edit",
+          "locatorHint": "page.getByRole('menuitem', { name: 'Edit' })"
+        },
+        {
+          "tag": "li",
+          "role": "menuitem",
+          "name": "Delete",
+          "locatorHint": "page.getByRole('menuitem', { name: 'Delete' })"
+        }
+      ]
+    }
+  },
+  "dialogs": [
+    {
+      "name": "Delete Confirmation",
+      "trigger": "page.getByRole('menuitem', { name: 'Delete' })",
+      "visibleText": [
+        "Delete Confirmation",
+        "Are you sure you want to delete this Goods Received Note ?",
+        "Yes",
+        "No"
+      ],
+      "interactiveControls": [
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Yes",
+          "value": "",
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "dialog",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('dialog').getByRole('button', { name: 'Yes' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "No",
+          "value": "",
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "dialog",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('dialog').getByRole('button', { name: 'No' })"
+        }
+      ]
+    }
+  ]
+}

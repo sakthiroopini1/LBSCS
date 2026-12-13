@@ -1,0 +1,41 @@
+{
+  "id": "purchase-payment-view",
+  "screenName": "Purchase Payment View",
+  "group": "Purchase Payment",
+  "type": "view",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchaseAdvPayReceipt/1/view/133",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchaseAdvPayReceipt/1/view/133",
+  "verifiedBeta2": true,
+  "extractedAt": "2026-12-10T11:34:49.252Z",
+  "pageTitle": "Purchase Payment | LBSCS",
+  "breadcrumbText": "",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Purchase Payment View",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Purchase Payment View' })"
+    }
+  ],
+  "tableHeaders": [],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "nearestHeading": "Purchase Payment View",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    }
+  ],
+  "dateGroups": [],
+  "toasts": [],
+  "notes": []
+}

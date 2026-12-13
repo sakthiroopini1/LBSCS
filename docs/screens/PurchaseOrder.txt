@@ -1,0 +1,3 @@
+Purchase Order List - https://lbscsv2react.accozen.co.in/v2/#/purchaseestimate/list/page/1
+Purchase Order Add - https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseestimate/1/add
+Purchase Order View - https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseestimate/1/view/4

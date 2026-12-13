@@ -1,0 +1,41 @@
+Customer Master
+Customer List - https://lbscsv2react.accozen.co.in/v2/#/customer/list/page/1
+Customer Add - https://lbscsv2react.accozen.co.in/v2/#/customer/1/add
+Customer Edit - https://lbscsv2react.accozen.co.in/v2/#/customer/1/edit/23
+Customer View - https://lbscsv2react.accozen.co.in/v2/#/customer/1/view/23
+
+Sales Estimate
+Sales Estimate List - https://lbscsv2react.accozen.co.in/v2/#/salesestimate/list/page/1
+Sales Estimate Add - https://lbscsv2react.accozen.co.in/v2/#/sales/salesestimate/1/add
+Sales Estimate Edit - https://lbscsv2react.accozen.co.in/v2/#/salesestimate/1/edit/18
+Sales Estimate View - https://lbscsv2react.accozen.co.in/v2/#/salesestimate/1/view/18
+
+Sales Order
+Sales Order List - https://lbscsv2react.accozen.co.in/v2/#/salesorder/list/page/1
+Sales Order Add - https://lbscsv2react.accozen.co.in/v2/#/sales/salesorder/1/add
+Sales Order Edit - https://lbscsv2react.accozen.co.in/v2/#/salesorder/1/edit/36
+Sales Order View -https://lbscsv2react.accozen.co.in/v2/#/salesorder/1/view/36
+
+Sales Invoice
+Sales Invoice List -https://lbscsv2react.accozen.co.in/v2/#/salesinvoice/list/page/1
+Sales Invoice Add - https://lbscsv2react.accozen.co.in/v2/#/sales/salesinvoice/1/add
+Sales Invoice Edit - https://lbscsv2react.accozen.co.in/v2/#/sales/salesinvoice/1/edit/43
+Sales Invoice View - https://lbscsv2react.accozen.co.in/v2/#/salesinvoice/1/view/6
+Sales Invoice Duplicate - https://lbscsv2react.accozen.co.in/v2/#/sales/salesinvoice/1/duplicate/6
+
+Sales Payment
+Sales Payment List - https://lbscsv2react.accozen.co.in/v2/#/advancepayment/list/page/1
+Sales Payment Add -https://lbscsv2react.accozen.co.in/v2/#/advancepayment/1/add
+Sales Payment View - https://lbscsv2react.accozen.co.in/v2/#/advancepayment/1/view/15
+
+Sales Payment Return
+Sales Payment Return List - https://lbscsv2react.accozen.co.in/v2/#/advancepaymentreturn/list/page/1
+Sales Payment Return Add - https://lbscsv2react.accozen.co.in/v2/#/advancepaymentreturn/1/add
+Sales Payment Return View - https://lbscsv2react.accozen.co.in/v2/#/advancepaymentreturn/1/view/57
+
+Customer Sales Invoice Return
+Customer Sales Invoice Return List - https://lbscsv2react.accozen.co.in/v2/#/customersalesinvoicereturn/list/page/1
+Customer Sales Invoice Add - https://lbscsv2react.accozen.co.in/v2/#/sales/customersalesinvoicereturn/1/add
+Customer Sales Invoice Edit - https://lbscsv2react.accozen.co.in/v2/#/sales/customersalesinvoicereturn/1/edit/1
+Customer Sales Invoice View - https://lbscsv2react.accozen.co.in/v2/#/customersalesinvoicereturn/1/view/1
+

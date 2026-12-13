@@ -1,0 +1,19 @@
+{
+  "positive": {
+    "bundleNamePrefix": "QA_BUNDLE_",
+    "qty": "2"
+  },
+  "edit": {
+    "updatedQty": "4"
+  },
+  "negative": {
+    "nonNumericQty": "abc!@#",
+    "negativeQty": "-5",
+    "nonExistentSearch": "ZZZ_NO_SUCH_BUNDLE_999"
+  },
+  "edge": {
+    "decimalQty": "1.5",
+    "spacedName": "  QA Spaced Bundle  ",
+    "longText": "LongBundle_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890"
+  }
+}

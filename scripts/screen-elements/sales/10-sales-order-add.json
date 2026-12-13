@@ -1,0 +1,1126 @@
+{
+  "screenName": "Sales Order Add",
+  "screenNumber": 10,
+  "url": "https://lbscsv2react.accozen.co.in/v2/#/sales/salesorder/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/sales/salesorder/1/add",
+  "verifiedBeta2": true,
+  "pageTitle": "Sales | LBSCS",
+  "extractedAt": "2026-12-09T04:48:29.961Z",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Dashboard",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Dashboard' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Task Management",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Task Management' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Task Overview",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Task Overview' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Customer",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Customer' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Job Card",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Job Card' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "CRM",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'CRM' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Sales",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Sales' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Enquiry",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Enquiry' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Sales Estimate",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Sales Estimate' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Sales Order",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Sales Order' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Sales Invoice",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Sales Invoice' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Misc. Invoice",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Misc. Invoice' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Sales Payment",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Sales Payment' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Sales Payment Return",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Sales Payment Return' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Delivery Instruction",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Delivery Instruction' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Gift Voucher",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Gift Voucher' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Customer Sales Invoice Return",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Customer Sales Invoice Return' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Purchase",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Purchase' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Bank & Cash",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Bank & Cash' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Accounts",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Accounts' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Human Resource",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Human Resource' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Distributor",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Distributor' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Inventory",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Inventory' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Products & Services",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Products & Services' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Master",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Master' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Utilities",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Utilities' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Reports",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Reports' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Change Password",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Change Password' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Sales Order Add",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Sales Order Add' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Bill To *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Bill To *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Order No",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Order No' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Order Prefix",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Order Prefix' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Address",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Address' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Order Date *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Order Date *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Expiry date",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Expiry date' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Payment Terms",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Payment Terms' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Insurance %",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Insurance %' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Insurance Charge",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Insurance Charge' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Packing %",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Packing %' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Packing Charge",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Packing Charge' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Tax No",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Tax No' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Payee",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Payee' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Consignee",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Consignee' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Sales Person Name",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Sales Person Name' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Po Number",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Po Number' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Po Date",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Po Date' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Cost Center*",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Cost Center*' })"
+    }
+  ],
+  "tableHeaders": [
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'expand all' })",
+      "context": "Contains 'expand all' button"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "NAME",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'NAME' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "UOM",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'UOM' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "PRICE",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PRICE' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "QTY",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'QTY' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "DISCOUNT",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'DISCOUNT' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "DISC.AMOUNT",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'DISC.AMOUNT' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "ROW TOTAL",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'ROW TOTAL' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open drawer",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open drawer' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Switch to Old Version",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'Switch to Old Version' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open profile",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open profile' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "L",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'L' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Dashboard",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Dashboard' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Task Management",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Task Management' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Task Overview",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Task Overview' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Customer",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Customer' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Job Card",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Job Card' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "CRM",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'CRM' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Sales",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Sales' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Enquiry",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Enquiry' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Sales Estimate",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Sales Estimate' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Sales Order",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Sales Order' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Sales Invoice",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Sales Invoice' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Misc. Invoice",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Misc. Invoice' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Sales Payment",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Sales Payment' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Sales Payment Return",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Sales Payment Return' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Delivery Instruction",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Delivery Instruction' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Gift Voucher",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Gift Voucher' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Customer Sales Invoice Return",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Customer Sales Invoice Return' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Purchase",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Purchase' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Bank & Cash",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Bank & Cash' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Accounts",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Accounts' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Human Resource",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Human Resource' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Distributor",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Distributor' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Inventory",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Inventory' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Products & Services",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Products & Services' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Master",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Master' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Utilities",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Utilities' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "Reports",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Reports' })"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Change Password",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Change Password' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "",
+      "id": "autocomplete-customer_id",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox')"
+    },
+    {
+      "tag": "a",
+      "role": "link",
+      "name": "Add New Customer",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('link', { name: 'Add New Customer' })"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "role": "spinbutton",
+      "name": "Order No",
+      "placeholder": "Order No",
+      "id": "text-field-sales_order_no",
+      "disabled": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Order No' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "Select",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Select' })"
+    },
+    {
+      "tag": "textarea",
+      "role": "textbox",
+      "name": "Customer Details",
+      "placeholder": "Customer Details",
+      "id": "text-field-customer_address",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox', { name: 'Customer Details' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Year",
+      "id": ":rl4:-year",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Year' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Month",
+      "id": ":rl4:-month",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Month' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Day",
+      "id": ":rl4:-day",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Day' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Choose date, selected date is Dec 9, 2026",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Choose date, selected date is Dec 9, 2026' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Year",
+      "id": ":rl9:-year",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Year' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Month",
+      "id": ":rl9:-month",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Month' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Day",
+      "id": ":rl9:-day",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Day' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Choose date",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Choose date' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "Due On Receipt Days",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Due On Receipt Days' })"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "role": "spinbutton",
+      "name": "",
+      "id": "text-field-insurance_percentage",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton')"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "role": "spinbutton",
+      "name": "",
+      "id": "text-field-insurance_charge",
+      "disabled": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton')"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "role": "spinbutton",
+      "name": "",
+      "id": "text-field-packing_percentage",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton')"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "role": "spinbutton",
+      "name": "",
+      "id": "text-field-packing_charge",
+      "disabled": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton')"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "textbox",
+      "name": "Tax No",
+      "placeholder": "Tax No",
+      "id": "text-field-gst_no",
+      "disabled": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox', { name: 'Tax No' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "",
+      "id": "autocomplete-payee",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox')"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "",
+      "id": "autocomplete-consignee",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox')"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "",
+      "id": "autocomplete-sales_person_id",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox')"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "textbox",
+      "name": "",
+      "id": "text-field-po_number",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox')"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Year",
+      "id": ":rlr:-year",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Year' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Month",
+      "id": ":rlr:-month",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Month' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Day",
+      "id": ":rlr:-day",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Day' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Choose date",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Choose date' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "Sivakasi",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Sivakasi' })"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "role": "checkbox",
+      "name": "Is Flatted Discount",
+      "checked": false,
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('checkbox', { name: 'Is Flatted Discount' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "expand all",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'expand all' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "expand row",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'expand row' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "Search item...",
+      "placeholder": "Search item...",
+      "id": "autocomplete-item",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Search item...' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "Unit",
+      "placeholder": "Unit",
+      "id": "autocomplete-id",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Unit' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "textbox",
+      "name": "",
+      "id": ":rmk:",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox')"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "textbox",
+      "name": "",
+      "id": ":rml:",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox')"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "%",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: '%' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "textbox",
+      "name": "",
+      "id": ":rmn:",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox')"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button')"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "disabled": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button')"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "+ Add More",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: '+ Add More' })"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "role": "spinbutton",
+      "name": "",
+      "id": ":rm4:",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton')"
+    },
+    {
+      "tag": "textarea",
+      "role": "textbox",
+      "name": "Thanks for your business.",
+      "placeholder": "Thanks for your business.",
+      "id": ":rm5:",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox', { name: 'Thanks for your business.' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "RESET",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "SAVE",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+    }
+  ],
+  "toasts": []
+}

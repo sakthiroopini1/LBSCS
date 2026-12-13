@@ -1,0 +1,386 @@
+{
+  "screenName": "Inventory Transit List",
+  "screenNumber": 6,
+  "url": "https://lbscsv2react.accozen.co.in/v2/#/inventorytransit/list/page/1",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/inventorytransit/list/page/1",
+  "verifiedBeta2": true,
+  "pageTitle": "Inventory Transit | LBSCS",
+  "breadcrumbText": "Inventory Transit Result Based On To Date: 2026/12/08",
+  "extractedAt": "2026-12-08T10:19:37.139Z",
+  "headings": [],
+  "tableHeaders": [
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "ID",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'ID' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "DATE",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'DATE' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "FROM COST CENTER",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'FROM COST CENTER' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "TYPE",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'TYPE' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "STATUS",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'STATUS' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "ACTION",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'ACTION' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open drawer",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open drawer' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open more menu",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open more menu' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Search",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Search' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "+ Add New",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: '+ Add New' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Columns",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Columns' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "50",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: '50' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Go to previous page",
+      "disabled": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Go to previous page' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "page 1",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'page 1' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Go to next page",
+      "disabled": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Go to next page' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "context": "Row action menu trigger (1 per table row; 19 visible buttons)",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('row').getByRole('button')"
+    }
+  ],
+  "expandedPanels": {
+    "searchFilterPanel": {
+      "trigger": "page.getByRole('button', { name: 'Search' })",
+      "headings": [],
+      "interactiveControls": [
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Year",
+          "id": ":rrg:-year",
+          "disabled": false,
+          "section": "main_content",
+          "groupLabel": "From Date",
+          "locatorHint": "page.getByRole('group', { name: 'From Date' }).getByRole('spinbutton', { name: 'Year' })"
+        },
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Month",
+          "id": ":rrg:-month",
+          "disabled": false,
+          "section": "main_content",
+          "groupLabel": "From Date",
+          "locatorHint": "page.getByRole('group', { name: 'From Date' }).getByRole('spinbutton', { name: 'Month' })"
+        },
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Day",
+          "id": ":rrg:-day",
+          "disabled": false,
+          "section": "main_content",
+          "groupLabel": "From Date",
+          "locatorHint": "page.getByRole('group', { name: 'From Date' }).getByRole('spinbutton', { name: 'Day' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Choose date",
+          "disabled": false,
+          "section": "main_content",
+          "groupLabel": "From Date",
+          "locatorHint": "page.getByRole('group', { name: 'From Date' }).getByRole('button', { name: 'Choose date' })"
+        },
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Year",
+          "id": ":rrl:-year",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('spinbutton', { name: 'Year' })"
+        },
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Month",
+          "id": ":rrl:-month",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('spinbutton', { name: 'Month' })"
+        },
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Day",
+          "id": ":rrl:-day",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('spinbutton', { name: 'Day' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Choose date, selected date is Dec 8, 2026",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('button', { name: 'Choose date, selected date is Dec 8, 2026' })"
+        },
+        {
+          "tag": "div",
+          "role": "combobox",
+          "name": "From Cost Center",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('combobox', { name: 'From Cost Center' })"
+        },
+        {
+          "tag": "div",
+          "role": "combobox",
+          "name": "Type",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('combobox', { name: 'Type' })"
+        },
+        {
+          "tag": "div",
+          "role": "combobox",
+          "name": "All Status",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('combobox', { name: 'All Status' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Reset",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('button', { name: 'Reset' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Search",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('button', { name: 'Search' })"
+        }
+      ]
+    },
+    "columnsPanel": {
+      "trigger": "page.getByRole('button', { name: 'Columns' })",
+      "containerRole": "tooltip",
+      "panelTitleText": "Customize Columns",
+      "headings": [],
+      "interactiveControls": [
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('tooltip').getByRole('button').first()"
+        },
+        {
+          "tag": "input",
+          "type": "search",
+          "role": "searchbox",
+          "name": "Search",
+          "placeholder": "Search",
+          "id": ":rrv:",
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('searchbox', { name: 'Search' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "ID",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'ID' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "DATE",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'DATE' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "FROM COST CENTER",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'FROM COST CENTER' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "TYPE",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'TYPE' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "STATUS",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'STATUS' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "ACTION",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'ACTION' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "Show/Hide All",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'Show/Hide All' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Reset",
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('button', { name: 'Reset' })"
+        }
+      ]
+    },
+    "rowActionMenu": {
+      "trigger": "Row action button in ACTION column",
+      "interactiveControls": [
+        {
+          "tag": "a",
+          "role": "menuitem",
+          "name": "View",
+          "locatorHint": "page.getByRole('menuitem', { name: 'View' })"
+        }
+      ]
+    }
+  },
+  "toasts": [],
+  "notes": [
+    "Row action menu opened; no Delete option present."
+  ]
+}

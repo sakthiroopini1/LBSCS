@@ -1,0 +1,398 @@
+{
+  "screenName": "Purchase Order Add",
+  "screenNumber": 2,
+  "url": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseestimate/1/add",
+  "pageTitle": "Purchase | LBSCS",
+  "extractedAt": "2026-12-08T05:19:29Z",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Purchase Order Add",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Purchase Order Add' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Bill From *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Bill From *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Prefix",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Prefix' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Date *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Date *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Address",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Address' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Payment Terms",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Payment Terms' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Tax No",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Tax No' })"
+    }
+  ],
+  "tableHeaders": [
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "",
+      "context": "Contains 'expand all' button",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'expand all' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "NAME",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'NAME' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "UOM",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'UOM' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "PRICE",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PRICE' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "QTY",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'QTY' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "DISCOUNT",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'DISCOUNT' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "DISC.AMOUNT",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'DISC.AMOUNT' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "ROW TOTAL",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'ROW TOTAL' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open drawer",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open drawer' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open more menu",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open more menu' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "Vendor Details...",
+      "placeholder": "Vendor Details...",
+      "id": "autocomplete-customer_id",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Vendor Details...' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "Po Number",
+      "context": "Prefix selector",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Po Number' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Year",
+      "id": ":r3k:-year",
+      "context": "Date * picker",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Year' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Month",
+      "id": ":r3k:-month",
+      "context": "Date * picker",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Month' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Day",
+      "id": ":r3k:-day",
+      "context": "Date * picker",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Day' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Choose date, selected date is Dec 8, 2026",
+      "context": "Date * calendar button",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: /Choose date/ })"
+    },
+    {
+      "tag": "textarea",
+      "role": "textbox",
+      "name": "Contact Details...",
+      "placeholder": "Contact Details...",
+      "id": "text-field-customer_address",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox', { name: 'Contact Details...' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "Due On Receipt days",
+      "context": "Payment Terms selector",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Due On Receipt days' })"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "role": "checkbox",
+      "name": "Is Flatted Discount",
+      "checked": false,
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('checkbox', { name: 'Is Flatted Discount' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "textbox",
+      "name": "Tax No",
+      "placeholder": "Tax No",
+      "id": "text-field-gst_no",
+      "disabled": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox', { name: 'Tax No' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "expand all",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'expand all' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "expand row",
+      "context": "Toggles to 'collapse row' when expanded",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'expand row' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "Search item...",
+      "placeholder": "Search item...",
+      "id": "autocomplete-item",
+      "context": "Item row NAME column",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Search item...' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "Unit",
+      "placeholder": "Unit",
+      "id": "autocomplete-id",
+      "context": "Item row UOM column",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Unit' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "textbox",
+      "name": "",
+      "value": "0",
+      "id": ":r49:",
+      "context": "Item row PRICE column (cellIndex 3)",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.locator('table tbody tr').first().locator('td').nth(3).getByRole('textbox')"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "textbox",
+      "name": "",
+      "value": null,
+      "id": ":r4a:",
+      "context": "Item row QTY column (cellIndex 4)",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.locator('table tbody tr').first().locator('td').nth(4).getByRole('textbox')"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "%",
+      "context": "Item row DISCOUNT type selector (cellIndex 5)",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: '%' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "textbox",
+      "name": "",
+      "value": "0",
+      "id": ":r4c:",
+      "context": "Item row DISCOUNT value input (cellIndex 5)",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.locator('table tbody tr').first().locator('td').nth(5).getByRole('textbox')"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "context": "Table horizontal scroll / pagination button 1 below item table",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.locator('table ~ div button').nth(0)"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "context": "Table horizontal scroll / pagination button 2 below item table",
+      "disabled": true,
+      "section": "main_content",
+      "locatorHint": "page.locator('table ~ div button').nth(1)"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "+ Add More",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: '+ Add More' })"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "role": "spinbutton",
+      "name": "",
+      "value": "0.00",
+      "id": ":r3v:",
+      "context": "Round off: input",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.locator('input[type=\"number\"]').first()"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "RESET",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "SAVE",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+    }
+  ],
+  "toasts": []
+}

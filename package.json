@@ -1,0 +1,28 @@
+{
+  "name": "lbscs-playwright-suite",
+  "version": "1.0.0",
+  "description": "Unified Playwright E2E test suite for LBSCS Beta 2.0 across Product & Service, Inventory, Purchase, and Sales modules",
+  "scripts": {
+    "test": "playwright test --reporter=list",
+    "test:product": "playwright test --project=product-service --reporter=list",
+    "test:inventory": "playwright test --project=inventory --workers=1 --reporter=list",
+    "test:purchase": "playwright test --project=purchase-readonly --project=purchase-mutating --reporter=list",
+    "test:purchase:readonly": "playwright test --project=purchase-readonly --reporter=list",
+    "test:purchase:mutating": "playwright test --project=purchase-mutating --workers=1 --reporter=list",
+    "test:sales": "playwright test --project=sales --reporter=list",
+    "test:customer": "playwright test tests/sales/customer --project=sales --reporter=list",
+    "test:cross-module": "playwright test --project=cross-module --workers=1 --reporter=list",
+    "test:shared": "playwright test --project=shared --reporter=list",
+    "test:bank-cash": "playwright test --project=bank-cash --workers=1",
+    "test:all:json": "playwright test --workers=1 --reporter=json,html",
+    "bugs:export": "node scripts/export-bugs.js",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "xlsx": "^0.18.5"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}

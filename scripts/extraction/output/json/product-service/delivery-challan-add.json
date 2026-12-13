@@ -1,0 +1,663 @@
+{
+  "id": "delivery-challan-add",
+  "screenName": "Delivery Challan Add",
+  "group": "Delivery Challan",
+  "type": "add",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/product-service/deliverychallan/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/product-service/deliverychallan/1/add",
+  "status": "OK",
+  "issues": [
+    "Empty SAVE showed no inline or toast validation text"
+  ],
+  "dom": {
+    "found": true,
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/product-service/deliverychallan/1/add",
+    "pageTitle": "LBSCS",
+    "breadcrumbText": "",
+    "bodyTextLength": 494,
+    "headings": [
+      {
+        "tag": "h6",
+        "text": "Delivery Challan Add"
+      },
+      {
+        "tag": "h6",
+        "text": "Date *"
+      },
+      {
+        "tag": "h6",
+        "text": "From Cost Center*"
+      },
+      {
+        "tag": "h6",
+        "text": "To Cost Center*"
+      },
+      {
+        "tag": "h6",
+        "text": "Comments"
+      },
+      {
+        "tag": "h6",
+        "text": "Item Table"
+      }
+    ],
+    "tabs": [],
+    "tableHeaders": [
+      "Item Table",
+      "ID",
+      "NAME",
+      "QTY",
+      "UOM"
+    ],
+    "paginationText": "",
+    "interactiveControls": [
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "BACK",
+        "labelText": "",
+        "nearestHeading": "Delivery Challan Add",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "BACK",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+      },
+      {
+        "tag": "span",
+        "role": "spinbutton",
+        "inputType": "",
+        "name": "Year",
+        "labelText": "Year",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": ":r2d:-year",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "2026",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Year' })"
+      },
+      {
+        "tag": "span",
+        "role": "spinbutton",
+        "inputType": "",
+        "name": "Month",
+        "labelText": "Month",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": ":r2d:-month",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "12",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Month' })"
+      },
+      {
+        "tag": "span",
+        "role": "spinbutton",
+        "inputType": "",
+        "name": "Day",
+        "labelText": "Day",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": ":r2d:-day",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "11",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Day' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "Choose date, selected date is Dec 11, 2026",
+        "labelText": "Choose date, selected date is Dec 11, 2026",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'Choose date, selected date is Dec 11, 2026' })"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Select Cost Center",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Select Cost Center",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "textarea",
+        "role": "textbox",
+        "inputType": "textarea",
+        "name": "Enter Comments",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter Comments",
+        "testId": "",
+        "stableId": "text-field-comments",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter Comments' })"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Product list...",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Product list...",
+        "testId": "",
+        "stableId": "autocomplete-product_name",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": true,
+        "colIndex": 1,
+        "columnHeader": "ID",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Product list...' })"
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "inputType": "number",
+        "name": "Qty",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Qty",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": true,
+        "colIndex": 2,
+        "columnHeader": "NAME",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Qty' })"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Uom Details...",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Uom Details...",
+        "testId": "",
+        "stableId": "autocomplete-uom_id",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": true,
+        "colIndex": 3,
+        "columnHeader": "QTY",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Uom Details...' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": true,
+        "colIndex": 4,
+        "columnHeader": "UOM",
+        "unlabelledCell": true,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('button.MuiButtonBase-root.MuiIconButton-root')"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "+ Add More",
+        "labelText": "",
+        "nearestHeading": "Item Table",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "+ Add More",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: '+ Add More' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "RESET",
+        "labelText": "",
+        "nearestHeading": "Date *",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "RESET",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "SAVE",
+        "labelText": "",
+        "nearestHeading": "Date *",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "SAVE",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+      }
+    ],
+    "dateGroups": [
+      {
+        "groupLabel": "",
+        "required": false
+      }
+    ],
+    "toasts": [],
+    "hasMain": true
+  },
+  "dropdowns": [
+    {
+      "kind": "mui-select",
+      "name": "From Cost Center*",
+      "nearestHeading": "From Cost Center*",
+      "currentValue": "Select Cost Center",
+      "options": [
+        {
+          "text": "Select",
+          "disabled": true
+        },
+        {
+          "text": "Chennai",
+          "disabled": false
+        },
+        {
+          "text": "Main Branch",
+          "disabled": false
+        },
+        {
+          "text": "Sivakasi",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 4,
+      "hasMore": false
+    },
+    {
+      "kind": "mui-select",
+      "name": "To Cost Center*",
+      "nearestHeading": "To Cost Center*",
+      "currentValue": "Select Cost Center",
+      "options": [
+        {
+          "text": "Select",
+          "disabled": true
+        },
+        {
+          "text": "Chennai",
+          "disabled": false
+        },
+        {
+          "text": "Main Branch",
+          "disabled": false
+        },
+        {
+          "text": "Sivakasi",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 4,
+      "hasMore": false
+    },
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Product list...",
+      "nearestHeading": "",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "AC Cabin Filter (AC-FLT-CAB-001)",
+          "disabled": false
+        },
+        {
+          "text": "AC Compressor (AC-COMP-001)",
+          "disabled": false
+        },
+        {
+          "text": "AC Condenser (AC-COND-001)",
+          "disabled": false
+        },
+        {
+          "text": "Air Filter (FLT-AIR-001)",
+          "disabled": false
+        },
+        {
+          "text": "Alternator (ALT-001)",
+          "disabled": false
+        },
+        {
+          "text": "Alternator Belt (BLT-ALT-001)",
+          "disabled": false
+        },
+        {
+          "text": "Amul Milk (101)",
+          "disabled": false
+        },
+        {
+          "text": "Battery 12V 35Ah (BAT-12V-35)",
+          "disabled": false
+        },
+        {
+          "text": "Brake Disc – Front (BRK-DISC-FR-001)",
+          "disabled": false
+        },
+        {
+          "text": "Brake Fluid DOT 4 – 500ml (BRK-FLD-DOT4)",
+          "disabled": false
+        },
+        {
+          "text": "Buttermilk (104)",
+          "disabled": false
+        },
+        {
+          "text": "Cabin Air Filter (FLT-CAB-001)",
+          "disabled": false
+        },
+        {
+          "text": "Car Horn Set (HRN-SET-001)",
+          "disabled": false
+        },
+        {
+          "text": "Clutch Master Cylinder (CLT-MST-001)",
+          "disabled": false
+        },
+        {
+          "text": "Clutch Plate (CLT-PLT-001)",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 53,
+      "hasMore": true
+    },
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Uom Details...",
+      "nearestHeading": "",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "Box_2917",
+          "disabled": false
+        },
+        {
+          "text": "EditUom_3120_1",
+          "disabled": false
+        },
+        {
+          "text": "Pkts_3732",
+          "disabled": false
+        },
+        {
+          "text": "Note_3718",
+          "disabled": false
+        },
+        {
+          "text": "UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU",
+          "disabled": false
+        },
+        {
+          "text": "123_278",
+          "disabled": false
+        },
+        {
+          "text": "Trim_0596",
+          "disabled": false
+        },
+        {
+          "text": "Kg",
+          "disabled": false
+        },
+        {
+          "text": "Ton_1963",
+          "disabled": false
+        },
+        {
+          "text": "Kg_2412",
+          "disabled": false
+        },
+        {
+          "text": "Kg",
+          "disabled": false
+        },
+        {
+          "text": "A@k",
+          "disabled": false
+        },
+        {
+          "text": "Ton",
+          "disabled": false
+        },
+        {
+          "text": "PCS",
+          "disabled": false
+        },
+        {
+          "text": "L",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 15,
+      "hasMore": false
+    }
+  ],
+  "listExtras": null,
+  "conditionalProbes": [],
+  "inputAnomalies": [
+    {
+      "field": "Qty",
+      "type": "number",
+      "issue": "Numeric field accepted negative value \"-5\""
+    }
+  ],
+  "emptySaveValidation": {
+    "tested": true,
+    "urlAfterSave": "https://lbscsv2react.accozen.co.in/v2/#/product-service/deliverychallan/1/add",
+    "toasts": [],
+    "inlineErrors": [],
+    "invalidFields": [
+      {
+        "field": "Product list...",
+        "message": ""
+      },
+      {
+        "field": "Qty",
+        "message": ""
+      },
+      {
+        "field": "Uom Details...",
+        "message": ""
+      }
+    ]
+  },
+  "screenshotPath": "extraction/screenshots/product-service/delivery-challan-add.png"
+}

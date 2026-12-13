@@ -1,0 +1,245 @@
+{
+  "screenName": "Stock Wastage Add",
+  "screenNumber": 5,
+  "url": "https://lbscsv2react.accozen.co.in/v2/#/inventory/stockwastage/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/inventory/stockwastage/1/add",
+  "verifiedBeta2": true,
+  "pageTitle": "LBSCS",
+  "extractedAt": "2026-12-08T10:19:17.863Z",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Stock Wastage Add",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Stock Wastage Add' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Date",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Date' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Item Table",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Item Table' })"
+    }
+  ],
+  "tableHeaders": [
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Item Table",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Item Table' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "SL.NO",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'SL.NO' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "COST CENTER",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'COST CENTER' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "PRODUCT NAME",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PRODUCT NAME' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "SKU",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'SKU' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "UOM",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'UOM' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "QTY",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'QTY' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader')"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open drawer",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open drawer' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open more menu",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open more menu' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Year",
+      "id": ":roq:-year",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Year' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Month",
+      "id": ":roq:-month",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Month' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Day",
+      "id": ":roq:-day",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Day' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Choose date",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Choose date' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "Sivakasi",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Sivakasi' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "combobox",
+      "name": "Product Name",
+      "placeholder": "Product Name",
+      "id": "autocomplete-product_name",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'Product Name' })"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "role": "textbox",
+      "name": "Sku",
+      "placeholder": "Sku",
+      "id": ":rp1:",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('textbox', { name: 'Sku' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "UOM",
+      "disabled": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: 'UOM' })"
+    },
+    {
+      "tag": "input",
+      "type": "number",
+      "role": "spinbutton",
+      "name": "Qty",
+      "placeholder": "Qty",
+      "id": ":rp3:",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Qty' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "+ Add More",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: '+ Add More' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "RESET",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "SAVE",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "context": "Row action menu trigger (1 per table row; 1 visible buttons)",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('row').getByRole('button')"
+    }
+  ],
+  "toasts": []
+}

@@ -1,0 +1,52 @@
+{
+  "suppliers": {
+    "usd": {
+      "name": "Sakthi USD Customer"
+    },
+    "inr": {
+      "name": "Kannan"
+    }
+  },
+  "defaults": {
+    "costCenter": "Sivakasi",
+    "alternateCostCenter": "Main Branch"
+  },
+  "positive": {
+    "itemSearch": "Car Wash Kit",
+    "packSize": "5.000",
+    "deliveredQty": "2.00",
+    "comments": "Received in good condition"
+  },
+  "negative": {
+    "alphaQty": "abc",
+    "negativeQty": "-5",
+    "specialCharsQty": "!@#$%"
+  },
+  "edge": {
+    "leadingTrailingComments": "  GRN comment with spaces  ",
+    "specialCharsComments": "Batch#12/A!",
+    "zeroQty": "0"
+  },
+  "edit": {
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/purchase/goodsReceivedNote/1/edit/3",
+    "expectedSupplier": "Test Cust mxi5j1",
+    "expectedDate": "2026/11/04"
+  },
+  "view": {
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/purchase/goodsReceivedNote/1/view/3"
+  },
+  "list": {
+    "expectedColumns": [
+      "ID",
+      "DATE",
+      "COMPANY NAME",
+      "CUSTOMER NAME",
+      "COST CENTER",
+      "PRODUCTS",
+      "PACK SIZE",
+      "UOM",
+      "DELIVERED QUANTITY",
+      "ACTION"
+    ]
+  }
+}

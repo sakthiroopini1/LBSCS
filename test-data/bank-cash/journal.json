@@ -1,0 +1,24 @@
+{
+  "positive": {
+    "paymentModeCash": "Cash",
+    "paymentModeCheque": "Cheque",
+    "costCenter": "Sivakasi",
+    "currencyINR": "INR",
+    "currencyUSD": "USD",
+    "descriptionPrefix": "QA_BC_JRN_",
+    "amount": "250.75",
+    "viewExpectedLabels": ["Date", "From Account Name", "To Account Name", "Description", "Amount", "Payment Mode", "Cost Center"]
+  },
+  "negative": {
+    "negativeAmount": "-5",
+    "zeroAmount": "0",
+    "nonExistentSearch": "ZZZ_NONEXISTENT_JRN_999999"
+  },
+  "edge": {
+    "spacedDescription": "   QA Spaced Journal Entry   ",
+    "specialCharsDescription": "QA_Jrn_!@#$%^&*()",
+    "longDescription": "QA_LONG_JOURNAL_DESC_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_END",
+    "expectedHeaders": ["DATE", "FROM ACCOUNT", "TO ACCOUNT", "COST CENTER", "DESCRIPTION", "CHEQUE NO", "AMOUNT", "ACTION"],
+    "expectedRowActions": ["View", "Delete"]
+  }
+}

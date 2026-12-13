@@ -1,0 +1,110 @@
+{
+  "screenName": "Purchase Order View",
+  "screenNumber": 3,
+  "url": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseestimate/1/view/4",
+  "pageTitle": "Purchase | LBSCS",
+  "extractedAt": "2026-12-08T05:20:29Z",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Purchase Order View",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Purchase Order View' })"
+    }
+  ],
+  "tableHeaders": [
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "#",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: '#' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Name",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Name' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "UOM",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'UOM' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Qty",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Qty' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Price",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Price' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Row Total",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Row Total' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open drawer",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open drawer' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open more menu",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open more menu' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Edit",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Edit' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Print",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Print' })"
+    }
+  ],
+  "toasts": []
+}

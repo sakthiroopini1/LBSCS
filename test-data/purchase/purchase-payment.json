@@ -1,0 +1,50 @@
+{
+  "vendors": {
+    "usd": {
+      "name": "Sakthi USD Customer",
+      "currency": "USD"
+    },
+    "inr": {
+      "name": "Kannan",
+      "currency": "INR"
+    }
+  },
+  "positive": {
+    "amount": "1000.50",
+    "mode": "Cash",
+    "comments": "Advance payment for Purchase Order"
+  },
+  "negative": {
+    "negativeAmountInput": "-5",
+    "expectedStrippedAmount": "5",
+    "alphaAmount": "abc",
+    "zeroAmount": "0"
+  },
+  "edge": {
+    "leadingTrailingComments": "  Payment note with spaces  ",
+    "specialCharsComments": "Ref#2026/PAY-01!",
+    "decimalAmount": "99.99"
+  },
+  "view": {
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/purchaseAdvPayReceipt/1/view/133",
+    "expectedCustomerName": "Kannan",
+    "expectedPaymentMode": "Cash",
+    "expectedStatus": "used"
+  },
+  "list": {
+    "expectedColumns": [
+      "PURCHASE PAYMENT CODE",
+      "COMPANY",
+      "CUSTOMER",
+      "TOTAL AMOUNT (INR)",
+      "USED AMOUNT (INR)",
+      "BALANCE AMOUNT (INR)",
+      "TOTAL AMOUNT (Customer Currency)",
+      "USED AMOUNT (Customer Currency)",
+      "BALANCE AMOUNT (Customer Currency)",
+      "DATE",
+      "VOUCHER TYPE",
+      "ACTION"
+    ]
+  }
+}

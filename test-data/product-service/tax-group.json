@@ -1,0 +1,21 @@
+{
+  "positive": {
+    "taxType": "GST",
+    "namePrefix": "QA_TAX_GRP_",
+    "taxNoPrefix": "TG-",
+    "taxPercent": "18"
+  },
+  "edit": {
+    "updatedTaxPercent": "12"
+  },
+  "negative": {
+    "nonNumericTaxPercent": "abc!@#",
+    "negativeTaxPercent": "-5",
+    "nonExistentSearch": "ZZZ_NO_SUCH_TAX_GROUP_999"
+  },
+  "edge": {
+    "decimalTaxPercent": "18.5",
+    "spacedName": "  QA Spaced Tax Group  ",
+    "longText": "LongTaxGroup_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890"
+  }
+}

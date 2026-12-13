@@ -1,0 +1,65 @@
+{
+  "runTimestamp": "2026-12-08T05:20:30Z",
+  "authSource": "auth.setup.js",
+  "screensSource": "Screens.txt",
+  "outputDirectory": "./screen-elements/",
+  "nonDestructiveChecks": {
+    "searchFilterPanelExpanded": true,
+    "columnsPanelExpanded": true,
+    "rowActionMenuOpened": true,
+    "deleteDialogInspected": true,
+    "deleteDialogDismissedWith": "No",
+    "recordsDeleted": 0
+  },
+  "screens": [
+    {
+      "screenNumber": 1,
+      "screenName": "Purchase Order List",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/purchaseestimate/list/page/1",
+      "files": [
+        "screen-elements/01-purchase-order-list.json",
+        "screen-elements/01-purchase-order-list.md"
+      ],
+      "counts": {
+        "headings": 0,
+        "tableHeaders": 11,
+        "interactiveControlsInitial": 10,
+        "expandedSearchControls": 13,
+        "expandedColumnsControls": 15,
+        "rowActionMenuItems": 3,
+        "dialogs": 1,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 2,
+      "screenName": "Purchase Order Add",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseestimate/1/add",
+      "files": [
+        "screen-elements/02-purchase-order-add.json",
+        "screen-elements/02-purchase-order-add.md"
+      ],
+      "counts": {
+        "headings": 7,
+        "tableHeaders": 8,
+        "interactiveControls": 27,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 3,
+      "screenName": "Purchase Order View",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseestimate/1/view/4",
+      "files": [
+        "screen-elements/03-purchase-order-view.json",
+        "screen-elements/03-purchase-order-view.md"
+      ],
+      "counts": {
+        "headings": 1,
+        "tableHeaders": 6,
+        "interactiveControls": 5,
+        "toasts": 0
+      }
+    }
+  ]
+}

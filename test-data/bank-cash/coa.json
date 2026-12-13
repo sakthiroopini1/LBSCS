@@ -1,0 +1,19 @@
+{
+  "positive": {
+    "accountType": "Expense",
+    "altAccountType": "Income",
+    "namePrefix": "QA_BC_COA_",
+    "explicitCodeBase": 880000
+  },
+  "negative": {
+    "negativeCode": "-5",
+    "nonExistentSearch": "ZZZ_NONEXISTENT_COA_999999"
+  },
+  "edge": {
+    "spacedName": "   QA Spaced CoA Ledger   ",
+    "specialCharsName": "QA_CoA_!@#$%^&*()",
+    "longName": "QA_LONG_COA_NAME_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_END",
+    "expectedHeaders": ["ID", "CODE", "NAME", "PARENT LEDGER NAME", "ACTION"],
+    "expectedRowActions": ["View", "Edit"]
+  }
+}

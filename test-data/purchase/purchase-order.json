@@ -1,0 +1,52 @@
+{
+  "vendors": {
+    "usd": {
+      "name": "Sakthi USD Customer",
+      "currencySymbol": "$",
+      "expectedTaxNo": "33RTHYU5678R5T"
+    },
+    "inr": {
+      "name": "Kannan",
+      "currencySymbol": "₹",
+      "expectedTaxNo": "33AAACH7409R1Z8"
+    }
+  },
+  "positive": {
+    "itemSearch": "AC Compressor",
+    "price": "1200",
+    "qty": "3",
+    "discountPercent": "5",
+    "flattedDiscountPercent": "10",
+    "flattedDiscountAmount": "150.75",
+    "negativeRoundOff": "-0.25"
+  },
+  "negative": {
+    "flattedDiscountPercentOver100": "120",
+    "negativeQty": "-5",
+    "alphaPrice": "abc",
+    "specialCharsPrice": "!@#$%"
+  },
+  "edge": {
+    "maxFlattedDiscountPercent": "100",
+    "zeroQty": "0",
+    "decimalFlattedAmount": "0.01"
+  },
+  "view": {
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseestimate/1/view/4"
+  },
+  "list": {
+    "expectedColumns": [
+      "ID",
+      "COMPANY NAME",
+      "VENDOR NAME",
+      "ADVANCE AMOUNT (INR)",
+      "TOTAL AMOUNT (INR)",
+      "ADVANCE AMOUNT (Customer Currency)",
+      "TOTAL AMOUNT (Customer Currency)",
+      "ORDER DATE",
+      "VALID DATE",
+      "STATUS",
+      "ACTION"
+    ]
+  }
+}

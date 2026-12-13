@@ -1,0 +1,357 @@
+{
+  "id": "services-edit",
+  "screenName": "Services Edit",
+  "group": "Services",
+  "type": "edit",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/product-service/service/1/edit/55",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/product-service/service/1/edit/55",
+  "status": "OK",
+  "issues": [],
+  "dom": {
+    "found": true,
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/product-service/service/1/edit/55",
+    "pageTitle": "LBSCS",
+    "breadcrumbText": "",
+    "bodyTextLength": 347,
+    "headings": [
+      {
+        "tag": "h6",
+        "text": "Service Edit"
+      },
+      {
+        "tag": "h6",
+        "text": "Name *"
+      },
+      {
+        "tag": "h6",
+        "text": "SKU *"
+      },
+      {
+        "tag": "h6",
+        "text": "Hsn/Legal Code *"
+      },
+      {
+        "tag": "h6",
+        "text": "UOM"
+      },
+      {
+        "tag": "h6",
+        "text": "Sales Price *"
+      },
+      {
+        "tag": "h6",
+        "text": "Description"
+      }
+    ],
+    "tabs": [],
+    "tableHeaders": [],
+    "paginationText": "",
+    "interactiveControls": [
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "BACK",
+        "labelText": "",
+        "nearestHeading": "Service Edit",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "BACK",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "inputType": "text",
+        "name": "Enter Name",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter Name",
+        "testId": "",
+        "stableId": "text-field-name",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Labour Charges (1001)",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter Name' })"
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "inputType": "text",
+        "name": "Enter the SKU",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter the SKU",
+        "testId": "",
+        "stableId": "text-field-sku",
+        "required": false,
+        "disabled": true,
+        "readOnly": false,
+        "defaultValue": "1001",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter the SKU' })"
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "inputType": "text",
+        "name": "Enter HSN Code",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter HSN Code",
+        "testId": "",
+        "stableId": "text-field-hsn_code",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter HSN Code' })"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Select UOM",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "inputType": "number",
+        "name": "Enter Sales Price",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter Sales Price",
+        "testId": "",
+        "stableId": "text-field-sales_price",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "87600.00",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Enter Sales Price' })"
+      },
+      {
+        "tag": "textarea",
+        "role": "textbox",
+        "inputType": "textarea",
+        "name": "Enter Description",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter Description",
+        "testId": "",
+        "stableId": "text-field-description",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter Description' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "RESET",
+        "labelText": "",
+        "nearestHeading": "Name *",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "RESET",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "SAVE",
+        "labelText": "",
+        "nearestHeading": "Name *",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "SAVE",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+      }
+    ],
+    "dateGroups": [],
+    "toasts": [],
+    "hasMain": true
+  },
+  "dropdowns": [
+    {
+      "kind": "mui-select",
+      "name": "UOM",
+      "nearestHeading": "UOM",
+      "currentValue": "Select UOM",
+      "options": [
+        {
+          "text": "Select UOM",
+          "disabled": true
+        },
+        {
+          "text": "Box_2917",
+          "disabled": false
+        },
+        {
+          "text": "EditUom_3120_1",
+          "disabled": false
+        },
+        {
+          "text": "Pkts_3732",
+          "disabled": false
+        },
+        {
+          "text": "Note_3718",
+          "disabled": false
+        },
+        {
+          "text": "UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU",
+          "disabled": false
+        },
+        {
+          "text": "123_278",
+          "disabled": false
+        },
+        {
+          "text": "Trim_0596",
+          "disabled": false
+        },
+        {
+          "text": "Kg",
+          "disabled": false
+        },
+        {
+          "text": "Ton_1963",
+          "disabled": false
+        },
+        {
+          "text": "Kg_2412",
+          "disabled": false
+        },
+        {
+          "text": "Kg",
+          "disabled": false
+        },
+        {
+          "text": "A@k",
+          "disabled": false
+        },
+        {
+          "text": "Ton",
+          "disabled": false
+        },
+        {
+          "text": "PCS",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 16,
+      "hasMore": true
+    }
+  ],
+  "listExtras": null,
+  "conditionalProbes": [],
+  "inputAnomalies": [],
+  "emptySaveValidation": null,
+  "screenshotPath": "extraction/screenshots/product-service/services-edit.png"
+}

@@ -1,0 +1,14 @@
+.env
+.auth/
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+.playwright-cli/
+.playwright-mcp/
+*.log
+audit/screenshots/
+audit/traces/
+audit/.checkpoint.json
+audit/.thumbnails/
+Developer-Audit-Report.backup.docx

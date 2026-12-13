@@ -1,0 +1,40 @@
+{
+  "vendors": {
+    "usd": "Sakthi USD Customer",
+    "inr": "Kannan"
+  },
+  "positive": {
+    "advanceOptionPattern": ".*\\(Advance\\)",
+    "returnAmount": "100",
+    "paymentMode": "Cash",
+    "description": "Refund of unused advance"
+  },
+  "negative": {
+    "amountExceedingBalance": "999999999",
+    "expectedToastPattern": "Given Amount is greater than the balance Amount|greater than|less than",
+    "negativeAmountInput": "-5",
+    "expectedStrippedAmount": "5"
+  },
+  "edge": {
+    "leadingTrailingDescription": "  Advance return note  ",
+    "specialCharsDescription": "RET/2026-#01",
+    "decimalAmount": "10.25"
+  },
+  "view": {
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchasepaymentreturn/1/view/124"
+  },
+  "list": {
+    "expectedColumns": [
+      "COMPANY",
+      "CUSTOMER",
+      "PREFIX",
+      "RETURN AMOUNT (INR)",
+      "DATE",
+      "ACCOUNT",
+      "PAYMENT MODE",
+      "VOUCHER TYPE",
+      "CREATED BY",
+      "ACTION"
+    ]
+  }
+}

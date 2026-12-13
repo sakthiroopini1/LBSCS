@@ -1,0 +1,79 @@
+{
+  "id": "debit-note-view",
+  "screenName": "Debit Note View",
+  "group": "Debit Note",
+  "type": "view",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/debitnote/1/view/46",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/debitnote/1/view/46",
+  "status": "OK",
+  "issues": [],
+  "dom": {
+    "found": true,
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/debitnote/1/view/46",
+    "pageTitle": "Debit Note | LBSCS",
+    "breadcrumbText": "",
+    "bodyTextLength": 347,
+    "headings": [
+      {
+        "tag": "h6",
+        "text": "Debit Note View"
+      }
+    ],
+    "tabs": [],
+    "tableHeaders": [],
+    "paginationText": "",
+    "interactiveControls": [
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "BACK",
+        "labelText": "",
+        "nearestHeading": "Debit Note View",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "BACK",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+      }
+    ],
+    "dateGroups": [],
+    "toasts": [],
+    "hasMain": true
+  },
+  "viewFields": [
+    "Debit Note View",
+    "BACK",
+    "Date",
+    "2026/11/03",
+    "Company Name",
+    "-",
+    "Customer Name",
+    "Sakthi USD Customer",
+    "Total Amount",
+    "1500.00",
+    "Prefix",
+    "-",
+    "Comments",
+    "-"
+  ],
+  "dropdowns": [],
+  "listExtras": null,
+  "conditionalProbes": [],
+  "inputAnomalies": [],
+  "emptySaveValidation": null,
+  "screenshotPath": "scripts/extraction/output/screenshots/bank-cash/debit-note-view.png"
+}

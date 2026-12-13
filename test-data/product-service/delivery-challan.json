@@ -1,0 +1,19 @@
+{
+  "positive": {
+    "fromCostCenter": "Sivakasi",
+    "toCostCenter": "Main Branch",
+    "qty": "5"
+  },
+  "edit": {
+    "updatedQty": "8"
+  },
+  "negative": {
+    "nonNumericQty": "abc!@#",
+    "negativeQty": "-5",
+    "nonExistentSearch": "ZZZ_NO_SUCH_CHALLAN_999"
+  },
+  "edge": {
+    "decimalQty": "2.5",
+    "zeroQty": "0"
+  }
+}

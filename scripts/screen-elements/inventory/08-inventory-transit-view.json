@@ -1,0 +1,112 @@
+{
+  "screenName": "Inventory Transit View",
+  "screenNumber": 8,
+  "url": "https://lbscsv2react.accozen.co.in/v2/#/inventorytransit/1/view/19",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/inventorytransit/1/view/19",
+  "verifiedBeta2": true,
+  "pageTitle": "Inventory Transit | LBSCS",
+  "extractedAt": "2026-12-08T10:19:41.190Z",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Inventory Transit View",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Inventory Transit View' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Date",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Date' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "From Cost Center",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'From Cost Center' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Type",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Type' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Comments",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Comments' })"
+    }
+  ],
+  "tableHeaders": [
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "S.No",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'S.No' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Name",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Name' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Qty",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Qty' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "UOM",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'UOM' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open drawer",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open drawer' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open more menu",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open more menu' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    }
+  ],
+  "toasts": []
+}

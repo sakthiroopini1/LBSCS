@@ -1,0 +1,217 @@
+{
+  "runTimestamp": "2026-12-08T10:20:28.006Z",
+  "authSource": "auth.setup.js",
+  "screensSource": "Module Wise Screen List/Inventory.txt",
+  "outputDirectory": "./screen-elements/inventory/",
+  "nonDestructiveChecks": {
+    "searchFilterPanelExpanded": true,
+    "columnsPanelExpanded": true,
+    "rowActionMenuOpened": true,
+    "deleteDialogInspected": false,
+    "recordsDeleted": 0
+  },
+  "validationErrors": 0,
+  "screens": [
+    {
+      "screenNumber": 1,
+      "screenName": "Inventory Stock",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/inventorystock/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/inventory/01-inventory-stock.json",
+        "screen-elements/inventory/01-inventory-stock.md"
+      ],
+      "counts": {
+        "headings": 0,
+        "tableHeaders": 7,
+        "interactiveControlsInitial": 10,
+        "expandedSearchControls": 8,
+        "expandedColumnsControls": 11,
+        "dialogs": 0,
+        "toasts": 0
+      },
+      "notes": [
+        "No data row action button found on list screen."
+      ]
+    },
+    {
+      "screenNumber": 2,
+      "screenName": "Stock Adjustment List",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/stockadjustment/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/inventory/02-stock-adjustment-list.json",
+        "screen-elements/inventory/02-stock-adjustment-list.md"
+      ],
+      "counts": {
+        "headings": 0,
+        "tableHeaders": 7,
+        "interactiveControlsInitial": 9,
+        "expandedSearchControls": 12,
+        "expandedColumnsControls": 11,
+        "dialogs": 0,
+        "toasts": 0
+      },
+      "notes": [
+        "No data row action button found on list screen."
+      ]
+    },
+    {
+      "screenNumber": 3,
+      "screenName": "Stock Adjustment Add",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/inventory/stockadjustment/1/add",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/inventory/03-stock-adjustment-add.json",
+        "screen-elements/inventory/03-stock-adjustment-add.md"
+      ],
+      "counts": {
+        "headings": 3,
+        "tableHeaders": 8,
+        "interactiveControlsInitial": 16,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 4,
+      "screenName": "Stock Wastage List",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/stockwastage/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/inventory/04-stock-wastage-list.json",
+        "screen-elements/inventory/04-stock-wastage-list.md"
+      ],
+      "counts": {
+        "headings": 0,
+        "tableHeaders": 7,
+        "interactiveControlsInitial": 9,
+        "expandedSearchControls": 12,
+        "expandedColumnsControls": 11,
+        "dialogs": 0,
+        "toasts": 0
+      },
+      "notes": [
+        "No data row action button found on list screen."
+      ]
+    },
+    {
+      "screenNumber": 5,
+      "screenName": "Stock Wastage Add",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/inventory/stockwastage/1/add",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/inventory/05-stock-wastage-add.json",
+        "screen-elements/inventory/05-stock-wastage-add.md"
+      ],
+      "counts": {
+        "headings": 3,
+        "tableHeaders": 8,
+        "interactiveControlsInitial": 16,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 6,
+      "screenName": "Inventory Transit List",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/inventorytransit/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/inventory/06-inventory-transit-list.json",
+        "screen-elements/inventory/06-inventory-transit-list.md"
+      ],
+      "counts": {
+        "headings": 0,
+        "tableHeaders": 6,
+        "interactiveControlsInitial": 10,
+        "expandedSearchControls": 13,
+        "expandedColumnsControls": 10,
+        "rowActionMenuItems": 1,
+        "dialogs": 0,
+        "toasts": 0
+      },
+      "notes": [
+        "Row action menu opened; no Delete option present."
+      ]
+    },
+    {
+      "screenNumber": 7,
+      "screenName": "Inventory Transit Add",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/inventory/inventorytransit/1/add",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/inventory/07-inventory-transit-add.json",
+        "screen-elements/inventory/07-inventory-transit-add.md"
+      ],
+      "counts": {
+        "headings": 5,
+        "tableHeaders": 5,
+        "interactiveControlsInitial": 17,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 8,
+      "screenName": "Inventory Transit View",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/inventorytransit/1/view/19",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/inventory/08-inventory-transit-view.json",
+        "screen-elements/inventory/08-inventory-transit-view.md"
+      ],
+      "counts": {
+        "headings": 5,
+        "tableHeaders": 4,
+        "interactiveControlsInitial": 3,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 9,
+      "screenName": "Exceed Min Stock Product",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/minstock/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/inventory/09-exceed-min-stock-product.json",
+        "screen-elements/inventory/09-exceed-min-stock-product.md"
+      ],
+      "counts": {
+        "headings": 0,
+        "tableHeaders": 6,
+        "interactiveControlsInitial": 5,
+        "expandedSearchControls": 4,
+        "expandedColumnsControls": 10,
+        "dialogs": 0,
+        "toasts": 0
+      },
+      "notes": [
+        "No data row action button found on list screen."
+      ]
+    },
+    {
+      "screenNumber": 10,
+      "screenName": "Stock Trace",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/stocktrace/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/inventory/10-stock-trace.json",
+        "screen-elements/inventory/10-stock-trace.md"
+      ],
+      "counts": {
+        "headings": 0,
+        "tableHeaders": 10,
+        "interactiveControlsInitial": 14,
+        "expandedSearchControls": 12,
+        "expandedColumnsControls": 14,
+        "dialogs": 0,
+        "toasts": 0
+      },
+      "notes": [
+        "No data row action button found on list screen."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "positive": {
+    "namePrefix": "QA_BC_ACC_",
+    "currencyINR": "INR",
+    "currencyUSD": "USD",
+    "initialBalance": "1000.50",
+    "zeroInitialBalance": "0",
+    "contactPerson": "QA Contact",
+    "phone": "9876543210",
+    "bankingUrl": "https://bank.example.com/login",
+    "description": "QA automated bank account"
+  },
+  "edit": {
+    "updatedContactPerson": "QA Updated Contact",
+    "updatedPhone": "9123456780",
+    "updatedDescription": "QA updated account description"
+  },
+  "negative": {
+    "negativeBalance": "-5",
+    "negativeAccountNo": "-5",
+    "negativePhone": "-5",
+    "nonExistentSearch": "ZZZ_NONEXISTENT_ACC_999999"
+  },
+  "edge": {
+    "spacedName": "   QA Spaced Account   ",
+    "specialCharsName": "QA_Acc_!@#$%^&*()",
+    "longText": "QA_LONG_ACCOUNT_TEXT_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_END",
+    "shortPhone": "123",
+    "longPhone": "987654321012345",
+    "invalidUrl": "not-a-valid-url",
+    "expectedHeaders": ["ID", "ACCOUNT NAME", "DESCRIPTION", "ACCOUNT NUMBER", "ACTION"],
+    "expectedRowActions": ["Edit", "Delete"]
+  }
+}

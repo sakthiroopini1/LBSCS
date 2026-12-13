@@ -1,0 +1,21 @@
+{
+  "positive": {
+    "taxType": "Tax",
+    "namePrefix": "QA_TAX_",
+    "taxNoPrefix": "TX-",
+    "taxPercent": "9"
+  },
+  "edit": {
+    "updatedTaxPercent": "14"
+  },
+  "negative": {
+    "nonNumericTaxPercent": "abc!@#",
+    "negativeTaxPercent": "-9",
+    "nonExistentSearch": "ZZZ_NO_SUCH_TAX_999"
+  },
+  "edge": {
+    "decimalTaxPercent": "2.5",
+    "spacedName": "  QA Spaced Tax  ",
+    "longText": "LongTax_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890"
+  }
+}

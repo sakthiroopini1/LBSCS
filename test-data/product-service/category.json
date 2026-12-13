@@ -1,0 +1,17 @@
+{
+  "positive": {
+    "namePrefix": "QA_CAT_"
+  },
+  "edit": {
+    "updatedNamePrefix": "QA_CAT_UPD_"
+  },
+  "negative": {
+    "whitespaceOnly": "   ",
+    "nonExistentSearch": "ZZZ_NO_SUCH_CATEGORY_999"
+  },
+  "edge": {
+    "spacedName": "  QA Spaced Category  ",
+    "specialCharsName": "Cat_@#$_1",
+    "longText": "LongCategory_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890"
+  }
+}

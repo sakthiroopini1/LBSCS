@@ -1,0 +1,135 @@
+{
+  "id": "goods-received-note-view",
+  "screenName": "Goods Received Note View",
+  "group": "Goods Received Note",
+  "type": "view",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/goodsReceivedNote/1/view/3",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/goodsReceivedNote/1/view/3",
+  "verifiedBeta2": true,
+  "extractedAt": "2026-12-10T11:43:02.107Z",
+  "pageTitle": "Purchase | LBSCS",
+  "breadcrumbText": "",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Goods Received Note View",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Goods Received Note View' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Supplier",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Supplier' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Date",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Date' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Cost Center",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Cost Center' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Attachments",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Attachments' })"
+    }
+  ],
+  "tableHeaders": [
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "#",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: '#' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "PRODUCTS",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PRODUCTS' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "UOM",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'UOM' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "PACK SIZE",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PACK SIZE' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "DELIVERED QUANTITY",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'DELIVERED QUANTITY' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "COMMENTS",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'COMMENTS' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "nearestHeading": "Goods Received Note View",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    },
+    {
+      "tag": "div",
+      "role": "button",
+      "name": "",
+      "nearestHeading": "Attachments",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiButtonBase-root.MuiChip-root')"
+    }
+  ],
+  "dateGroups": [],
+  "toasts": [],
+  "notes": []
+}

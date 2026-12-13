@@ -1,0 +1,1219 @@
+{
+  "id": "goods-received-note-add",
+  "screenName": "Goods Received Note Add",
+  "group": "Goods Received Note",
+  "type": "add",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/goodsReceivedNote/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/goodsReceivedNote/1/add",
+  "verifiedBeta2": true,
+  "extractedAt": "2026-12-10T11:35:16.152Z",
+  "pageTitle": "Purchase | LBSCS",
+  "breadcrumbText": "",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Goods Received Note Add",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Goods Received Note Add' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Supplier *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Supplier *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Date *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Date *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Cost Center*",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Cost Center*' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Attachments",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Attachments' })"
+    }
+  ],
+  "tableHeaders": [
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "#",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: '#' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "PRODUCTS",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PRODUCTS' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "UOM",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'UOM' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "PACK SIZE",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PACK SIZE' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "DELIVERED QUANTITY",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'DELIVERED QUANTITY' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "COMMENTS",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'COMMENTS' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "nearestHeading": "Goods Received Note Add",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    },
+    {
+      "tag": "input",
+      "inputType": "text",
+      "role": "combobox",
+      "name": "Supplier Details...",
+      "nearestHeading": "Supplier *",
+      "placeholder": "Supplier Details...",
+      "stableId": "autocomplete-customer_id",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('combobox', { name: 'Supplier Details...' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Year",
+      "nearestHeading": "Date *",
+      "stableId": ":r3s:-year",
+      "groupLabel": "Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Year' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Month",
+      "nearestHeading": "Date *",
+      "stableId": ":r3s:-month",
+      "groupLabel": "Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Month' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Day",
+      "nearestHeading": "Date *",
+      "stableId": ":r3s:-day",
+      "groupLabel": "Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Day' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Choose date, selected date is Dec 10, 2026",
+      "nearestHeading": "Date *",
+      "groupLabel": "Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('button', { name: 'Choose date, selected date is Dec 10, 2026' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "",
+      "nearestHeading": "Cost Center*",
+      "value": "Sivakasi",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+    },
+    {
+      "tag": "input",
+      "inputType": "file",
+      "role": "file",
+      "name": "",
+      "nearestHeading": "Attachments",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('input[type=\"file\"]')"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "nearestHeading": "Attachments",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('button.MuiButtonBase-root.MuiIconButton-root')"
+    },
+    {
+      "tag": "input",
+      "inputType": "text",
+      "role": "combobox",
+      "name": "Product list...",
+      "placeholder": "Product list...",
+      "stableId": "searchable-select",
+      "inTable": true,
+      "rowIndex": 0,
+      "colIndex": 1,
+      "columnHeader": "PRODUCTS",
+      "unlabelledCell": false,
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('combobox', { name: 'Product list...' })"
+    },
+    {
+      "tag": "input",
+      "inputType": "text",
+      "role": "combobox",
+      "name": "UOM Details...",
+      "placeholder": "UOM Details...",
+      "stableId": "searchable-select",
+      "inTable": true,
+      "rowIndex": 0,
+      "colIndex": 2,
+      "columnHeader": "UOM",
+      "unlabelledCell": false,
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('combobox', { name: 'UOM Details...' })"
+    },
+    {
+      "tag": "input",
+      "inputType": "number",
+      "role": "spinbutton",
+      "name": "Size",
+      "placeholder": "Size",
+      "inTable": true,
+      "rowIndex": 0,
+      "colIndex": 3,
+      "columnHeader": "PACK SIZE",
+      "unlabelledCell": false,
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Size' })"
+    },
+    {
+      "tag": "input",
+      "inputType": "number",
+      "role": "spinbutton",
+      "name": "Quantity",
+      "placeholder": "Quantity",
+      "inTable": true,
+      "rowIndex": 0,
+      "colIndex": 4,
+      "columnHeader": "DELIVERED QUANTITY",
+      "unlabelledCell": false,
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Quantity' })"
+    },
+    {
+      "tag": "textarea",
+      "role": "textbox",
+      "name": "Comments",
+      "placeholder": "Comments",
+      "inTable": true,
+      "rowIndex": 0,
+      "colIndex": 5,
+      "columnHeader": "COMMENTS",
+      "unlabelledCell": false,
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('textbox', { name: 'Comments' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "value": "",
+      "required": false,
+      "disabled": true,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('button.MuiButtonBase-root.MuiIconButton-root')"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Add More",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'Add More' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "RESET",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "SAVE",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+    }
+  ],
+  "dateGroups": [
+    {
+      "groupLabel": "Date *",
+      "valueText": "2026/ 12/ 10 ​",
+      "parts": [
+        {
+          "name": "Year",
+          "value": "2026",
+          "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Year' })"
+        },
+        {
+          "name": "Month",
+          "value": "12",
+          "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Month' })"
+        },
+        {
+          "name": "Day",
+          "value": "10",
+          "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Day' })"
+        }
+      ]
+    }
+  ],
+  "toasts": [],
+  "notes": [],
+  "dropdowns": [
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Supplier Details...",
+      "nearestHeading": "Supplier *",
+      "stableId": "autocomplete-customer_id",
+      "currentValue": "",
+      "first10Options": [
+        {
+          "text": "CU130 Edit Seed Customer 9009690801 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU130 Edit Seed Customer 9004332301 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU048 Email Whatsapp 9999999002 Sivakasi ravi@example.com",
+          "disabled": false
+        },
+        {
+          "text": "CU124 Max Data 9994926002 Sivakasi maxdata@example.com",
+          "disabled": false
+        },
+        {
+          "text": "CU039 Secondary Phone 9994321515 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU105 Purchase Only 9995172306 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU038 Primary Phone 9994321515 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU027 Future DOB 9991920113 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU025 Past DOB 9990342612 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU096 Same Address 9990049603 Sivakasi",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 52,
+      "hasMoreThan10": true
+    },
+    {
+      "kind": "mui-select",
+      "name": "Cost Center*",
+      "nearestHeading": "Cost Center*",
+      "stableId": "",
+      "currentValue": "Sivakasi",
+      "first10Options": [
+        {
+          "text": "-Select Cost Center-",
+          "disabled": true
+        },
+        {
+          "text": "transit",
+          "disabled": false
+        },
+        {
+          "text": "Chennai",
+          "disabled": false
+        },
+        {
+          "text": "Main Branch",
+          "disabled": false
+        },
+        {
+          "text": "Sivakasi",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 5,
+      "hasMoreThan10": false
+    },
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Product list...",
+      "nearestHeading": "",
+      "stableId": "searchable-select",
+      "currentValue": "",
+      "first10Options": [
+        {
+          "text": "AC Cabin Filter (AC-FLT-CAB-001)",
+          "disabled": false
+        },
+        {
+          "text": "AC Compressor (AC-COMP-001)",
+          "disabled": false
+        },
+        {
+          "text": "AC Condenser (AC-COND-001)",
+          "disabled": false
+        },
+        {
+          "text": "Air Filter (FLT-AIR-001)",
+          "disabled": false
+        },
+        {
+          "text": "Alternator (ALT-001)",
+          "disabled": false
+        },
+        {
+          "text": "Alternator Belt (BLT-ALT-001)",
+          "disabled": false
+        },
+        {
+          "text": "Amul Milk (101)",
+          "disabled": false
+        },
+        {
+          "text": "Battery 12V 35Ah (BAT-12V-35)",
+          "disabled": false
+        },
+        {
+          "text": "Brake Disc – Front (BRK-DISC-FR-001)",
+          "disabled": false
+        },
+        {
+          "text": "Brake Fluid DOT 4 – 500ml (BRK-FLD-DOT4)",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 53,
+      "hasMoreThan10": true
+    },
+    {
+      "kind": "autocomplete-combobox",
+      "name": "UOM Details...",
+      "nearestHeading": "",
+      "stableId": "searchable-select",
+      "currentValue": "",
+      "first10Options": [
+        {
+          "text": "Box_2917",
+          "disabled": false
+        },
+        {
+          "text": "EditUom_3120_1",
+          "disabled": false
+        },
+        {
+          "text": "Pkts_3732",
+          "disabled": false
+        },
+        {
+          "text": "Note_3718",
+          "disabled": false
+        },
+        {
+          "text": "UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU",
+          "disabled": false
+        },
+        {
+          "text": "123_278",
+          "disabled": false
+        },
+        {
+          "text": "Trim_0596",
+          "disabled": false
+        },
+        {
+          "text": "Kg",
+          "disabled": false
+        },
+        {
+          "text": "Ton_1963",
+          "disabled": false
+        },
+        {
+          "text": "Kg_2412",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 15,
+      "hasMoreThan10": true
+    }
+  ],
+  "conditionalObservations": {},
+  "vendorDependentObservations": {
+    "tested": true,
+    "vendorField": {
+      "found": true,
+      "comboIndex": 0,
+      "id": "autocomplete-customer_id",
+      "placeholder": "Supplier Details...",
+      "label": "Supplier *"
+    },
+    "observations": {
+      "Sakthi USD Customer": {
+        "vendorName": "Sakthi USD Customer",
+        "selected": true,
+        "dialogs": [],
+        "toasts": [],
+        "autoFilledFields": [
+          {
+            "name": "Supplier Details...",
+            "value": "Sakthi USD Customer(7898789098,sakthiroopini@stutzen.me)",
+            "disabled": false
+          },
+          {
+            "name": "Cost Center*",
+            "value": "Sivakasi",
+            "disabled": false
+          }
+        ],
+        "newControls": [
+          {
+            "tag": "span",
+            "role": "spinbutton",
+            "name": "Year",
+            "nearestHeading": "Date *",
+            "stableId": ":rc:-year",
+            "groupLabel": "Date *",
+            "value": "",
+            "required": true,
+            "disabled": false,
+            "readOnly": false,
+            "section": "main_content",
+            "locatorStrategy": "getByRole-in-group",
+            "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Year' })"
+          },
+          {
+            "tag": "span",
+            "role": "spinbutton",
+            "name": "Month",
+            "nearestHeading": "Date *",
+            "stableId": ":rc:-month",
+            "groupLabel": "Date *",
+            "value": "",
+            "required": true,
+            "disabled": false,
+            "readOnly": false,
+            "section": "main_content",
+            "locatorStrategy": "getByRole-in-group",
+            "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Month' })"
+          },
+          {
+            "tag": "span",
+            "role": "spinbutton",
+            "name": "Day",
+            "nearestHeading": "Date *",
+            "stableId": ":rc:-day",
+            "groupLabel": "Date *",
+            "value": "",
+            "required": true,
+            "disabled": false,
+            "readOnly": false,
+            "section": "main_content",
+            "locatorStrategy": "getByRole-in-group",
+            "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Day' })"
+          }
+        ],
+        "dependentDropdowns": [
+          {
+            "kind": "autocomplete-combobox",
+            "name": "Supplier Details...",
+            "nearestHeading": "Supplier *",
+            "stableId": "autocomplete-customer_id",
+            "currentValue": "Sakthi USD Customer(7898789098,sakthiroopini@stutzen.me)",
+            "first10Options": [
+              {
+                "text": "CU130 Edit Seed Customer 9009690801 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU130 Edit Seed Customer 9004332301 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU048 Email Whatsapp 9999999002 Sivakasi ravi@example.com",
+                "disabled": false
+              },
+              {
+                "text": "CU124 Max Data 9994926002 Sivakasi maxdata@example.com",
+                "disabled": false
+              },
+              {
+                "text": "CU039 Secondary Phone 9994321515 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU105 Purchase Only 9995172306 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU038 Primary Phone 9994321515 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU027 Future DOB 9991920113 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU025 Past DOB 9990342612 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU096 Same Address 9990049603 Sivakasi",
+                "disabled": false
+              }
+            ],
+            "totalVisibleOptions": 52,
+            "hasMoreThan10": true
+          },
+          {
+            "kind": "mui-select",
+            "name": "Cost Center*",
+            "nearestHeading": "Cost Center*",
+            "stableId": "",
+            "currentValue": "Sivakasi",
+            "first10Options": [
+              {
+                "text": "-Select Cost Center-",
+                "disabled": true
+              },
+              {
+                "text": "transit",
+                "disabled": false
+              },
+              {
+                "text": "Chennai",
+                "disabled": false
+              },
+              {
+                "text": "Main Branch",
+                "disabled": false
+              },
+              {
+                "text": "Sivakasi",
+                "disabled": false
+              }
+            ],
+            "totalVisibleOptions": 5,
+            "hasMoreThan10": false
+          },
+          {
+            "kind": "autocomplete-combobox",
+            "name": "Product list...",
+            "nearestHeading": "",
+            "stableId": "searchable-select",
+            "currentValue": "",
+            "first10Options": [
+              {
+                "text": "AC Cabin Filter (AC-FLT-CAB-001)",
+                "disabled": false
+              },
+              {
+                "text": "AC Compressor (AC-COMP-001)",
+                "disabled": false
+              },
+              {
+                "text": "AC Condenser (AC-COND-001)",
+                "disabled": false
+              },
+              {
+                "text": "Air Filter (FLT-AIR-001)",
+                "disabled": false
+              },
+              {
+                "text": "Alternator (ALT-001)",
+                "disabled": false
+              },
+              {
+                "text": "Alternator Belt (BLT-ALT-001)",
+                "disabled": false
+              },
+              {
+                "text": "Amul Milk (101)",
+                "disabled": false
+              },
+              {
+                "text": "Battery 12V 35Ah (BAT-12V-35)",
+                "disabled": false
+              },
+              {
+                "text": "Brake Disc – Front (BRK-DISC-FR-001)",
+                "disabled": false
+              },
+              {
+                "text": "Brake Fluid DOT 4 – 500ml (BRK-FLD-DOT4)",
+                "disabled": false
+              }
+            ],
+            "totalVisibleOptions": 53,
+            "hasMoreThan10": true
+          },
+          {
+            "kind": "autocomplete-combobox",
+            "name": "UOM Details...",
+            "nearestHeading": "",
+            "stableId": "searchable-select",
+            "currentValue": "",
+            "first10Options": [
+              {
+                "text": "Box_2917",
+                "disabled": false
+              },
+              {
+                "text": "EditUom_3120_1",
+                "disabled": false
+              },
+              {
+                "text": "Pkts_3732",
+                "disabled": false
+              },
+              {
+                "text": "Note_3718",
+                "disabled": false
+              },
+              {
+                "text": "UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU",
+                "disabled": false
+              },
+              {
+                "text": "123_278",
+                "disabled": false
+              },
+              {
+                "text": "Trim_0596",
+                "disabled": false
+              },
+              {
+                "text": "Kg",
+                "disabled": false
+              },
+              {
+                "text": "Ton_1963",
+                "disabled": false
+              },
+              {
+                "text": "Kg_2412",
+                "disabled": false
+              }
+            ],
+            "totalVisibleOptions": 15,
+            "hasMoreThan10": true
+          }
+        ],
+        "newTableHeaders": []
+      },
+      "Balaji": {
+        "vendorName": "Balaji",
+        "selected": true,
+        "dialogs": [],
+        "toasts": [],
+        "autoFilledFields": [
+          {
+            "name": "Supplier Details...",
+            "value": "Balaji(7890789078)",
+            "disabled": false
+          },
+          {
+            "name": "Cost Center*",
+            "value": "Sivakasi",
+            "disabled": false
+          }
+        ],
+        "newControls": [
+          {
+            "tag": "span",
+            "role": "spinbutton",
+            "name": "Year",
+            "nearestHeading": "Date *",
+            "stableId": ":rc:-year",
+            "groupLabel": "Date *",
+            "value": "",
+            "required": true,
+            "disabled": false,
+            "readOnly": false,
+            "section": "main_content",
+            "locatorStrategy": "getByRole-in-group",
+            "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Year' })"
+          },
+          {
+            "tag": "span",
+            "role": "spinbutton",
+            "name": "Month",
+            "nearestHeading": "Date *",
+            "stableId": ":rc:-month",
+            "groupLabel": "Date *",
+            "value": "",
+            "required": true,
+            "disabled": false,
+            "readOnly": false,
+            "section": "main_content",
+            "locatorStrategy": "getByRole-in-group",
+            "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Month' })"
+          },
+          {
+            "tag": "span",
+            "role": "spinbutton",
+            "name": "Day",
+            "nearestHeading": "Date *",
+            "stableId": ":rc:-day",
+            "groupLabel": "Date *",
+            "value": "",
+            "required": true,
+            "disabled": false,
+            "readOnly": false,
+            "section": "main_content",
+            "locatorStrategy": "getByRole-in-group",
+            "locatorHint": "page.getByRole('group', { name: 'Date *' }).getByRole('spinbutton', { name: 'Day' })"
+          }
+        ],
+        "dependentDropdowns": [
+          {
+            "kind": "autocomplete-combobox",
+            "name": "Supplier Details...",
+            "nearestHeading": "Supplier *",
+            "stableId": "autocomplete-customer_id",
+            "currentValue": "Balaji(7890789078)",
+            "first10Options": [
+              {
+                "text": "CU130 Edit Seed Customer 9009690801 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU130 Edit Seed Customer 9004332301 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU048 Email Whatsapp 9999999002 Sivakasi ravi@example.com",
+                "disabled": false
+              },
+              {
+                "text": "CU124 Max Data 9994926002 Sivakasi maxdata@example.com",
+                "disabled": false
+              },
+              {
+                "text": "CU039 Secondary Phone 9994321515 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU105 Purchase Only 9995172306 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU038 Primary Phone 9994321515 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU027 Future DOB 9991920113 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU025 Past DOB 9990342612 Sivakasi",
+                "disabled": false
+              },
+              {
+                "text": "CU096 Same Address 9990049603 Sivakasi",
+                "disabled": false
+              }
+            ],
+            "totalVisibleOptions": 52,
+            "hasMoreThan10": true
+          },
+          {
+            "kind": "mui-select",
+            "name": "Cost Center*",
+            "nearestHeading": "Cost Center*",
+            "stableId": "",
+            "currentValue": "Sivakasi",
+            "first10Options": [
+              {
+                "text": "-Select Cost Center-",
+                "disabled": true
+              },
+              {
+                "text": "transit",
+                "disabled": false
+              },
+              {
+                "text": "Chennai",
+                "disabled": false
+              },
+              {
+                "text": "Main Branch",
+                "disabled": false
+              },
+              {
+                "text": "Sivakasi",
+                "disabled": false
+              }
+            ],
+            "totalVisibleOptions": 5,
+            "hasMoreThan10": false
+          },
+          {
+            "kind": "autocomplete-combobox",
+            "name": "Product list...",
+            "nearestHeading": "",
+            "stableId": "searchable-select",
+            "currentValue": "",
+            "first10Options": [
+              {
+                "text": "AC Cabin Filter (AC-FLT-CAB-001)",
+                "disabled": false
+              },
+              {
+                "text": "AC Compressor (AC-COMP-001)",
+                "disabled": false
+              },
+              {
+                "text": "AC Condenser (AC-COND-001)",
+                "disabled": false
+              },
+              {
+                "text": "Air Filter (FLT-AIR-001)",
+                "disabled": false
+              },
+              {
+                "text": "Alternator (ALT-001)",
+                "disabled": false
+              },
+              {
+                "text": "Alternator Belt (BLT-ALT-001)",
+                "disabled": false
+              },
+              {
+                "text": "Amul Milk (101)",
+                "disabled": false
+              },
+              {
+                "text": "Battery 12V 35Ah (BAT-12V-35)",
+                "disabled": false
+              },
+              {
+                "text": "Brake Disc – Front (BRK-DISC-FR-001)",
+                "disabled": false
+              },
+              {
+                "text": "Brake Fluid DOT 4 – 500ml (BRK-FLD-DOT4)",
+                "disabled": false
+              }
+            ],
+            "totalVisibleOptions": 53,
+            "hasMoreThan10": true
+          },
+          {
+            "kind": "autocomplete-combobox",
+            "name": "UOM Details...",
+            "nearestHeading": "",
+            "stableId": "searchable-select",
+            "currentValue": "",
+            "first10Options": [
+              {
+                "text": "Box_2917",
+                "disabled": false
+              },
+              {
+                "text": "EditUom_3120_1",
+                "disabled": false
+              },
+              {
+                "text": "Pkts_3732",
+                "disabled": false
+              },
+              {
+                "text": "Note_3718",
+                "disabled": false
+              },
+              {
+                "text": "UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU",
+                "disabled": false
+              },
+              {
+                "text": "123_278",
+                "disabled": false
+              },
+              {
+                "text": "Trim_0596",
+                "disabled": false
+              },
+              {
+                "text": "Kg",
+                "disabled": false
+              },
+              {
+                "text": "Ton_1963",
+                "disabled": false
+              },
+              {
+                "text": "Kg_2412",
+                "disabled": false
+              }
+            ],
+            "totalVisibleOptions": 15,
+            "hasMoreThan10": true
+          }
+        ],
+        "newTableHeaders": []
+      }
+    }
+  },
+  "saveValidation": {
+    "tested": true,
+    "mode": "empty-form",
+    "clearedFields": [],
+    "beforeUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/goodsReceivedNote/1/add",
+    "afterUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/goodsReceivedNote/1/add",
+    "navigatedAway": false,
+    "unexpectedSaveSuccess": false,
+    "toasts": [],
+    "inlineErrors": [],
+    "invalidFields": [
+      {
+        "field": "Supplier Details...",
+        "message": ""
+      }
+    ]
+  },
+  "inputProbes": [
+    {
+      "label": "Date *",
+      "declaredType": "text",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "2026/12/10",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "2026/12/10",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "2026/12/10",
+          "nativeInvalid": false
+        }
+      ]
+    },
+    {
+      "label": "Cost Center*",
+      "declaredType": "text",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "1",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        }
+      ]
+    },
+    {
+      "label": "Table[PACK SIZE]",
+      "declaredType": "number",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-extract-probe-idx=\"2\"]')\u001b[22m\n"
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-extract-probe-idx=\"2\"]')\u001b[22m\n"
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-extract-probe-idx=\"2\"]')\u001b[22m\n"
+        }
+      ]
+    },
+    {
+      "label": "Table[DELIVERED QUANTITY]",
+      "declaredType": "number",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-extract-probe-idx=\"3\"]')\u001b[22m\n"
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-extract-probe-idx=\"3\"]')\u001b[22m\n"
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-extract-probe-idx=\"3\"]')\u001b[22m\n"
+        }
+      ]
+    }
+  ]
+}

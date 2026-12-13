@@ -1,0 +1,27 @@
+{
+  "positive": {
+    "paymentModeCash": "Cash",
+    "paymentModeCheque": "Cheque",
+    "costCenter": "Sivakasi",
+    "descriptionPrefix": "QA_BC_IBT_",
+    "fromAmount": "10.00",
+    "exchangeRate": "85.50",
+    "expectedToAmount": "855",
+    "viewExpectedLabels": ["Date", "From Account Name", "To Account Name", "From Amount", "Exchange", "To Amount", "Cost Center", "Payment Mode", "Description"]
+  },
+  "negative": {
+    "negativeAmount": "-5",
+    "negativeExchange": "-5",
+    "zeroAmount": "0",
+    "zeroExchange": "0",
+    "nonBankOptions": ["Net Banking", "Cheque"],
+    "nonExistentSearch": "ZZZ_NONEXISTENT_IBT_999999"
+  },
+  "edge": {
+    "spacedDescription": "   QA Spaced Internal Transfer   ",
+    "specialCharsDescription": "QA_Ibt_!@#$%^&*()",
+    "longDescription": "QA_LONG_IBT_DESC_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_END",
+    "expectedHeaders": ["DATE", "FROM ACCOUNT", "TO ACCOUNT", "COST CENTER", "DESCRIPTION", "AMOUNT", "ACTION"],
+    "expectedRowActions": ["View", "Delete"]
+  }
+}

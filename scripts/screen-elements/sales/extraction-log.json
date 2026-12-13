@@ -1,0 +1,499 @@
+{
+  "runTimestamp": "2026-12-09T04:51:01.152Z",
+  "authSource": "auth.setup.js",
+  "screensSource": "Module Wise Screen List/SalesModule.txt",
+  "outputDirectory": "./screen-elements/sales/",
+  "nonDestructiveChecks": {
+    "searchFilterPanelExpanded": true,
+    "columnsPanelExpanded": true,
+    "rowActionMenuOpened": true,
+    "deleteDialogInspected": true,
+    "recordsDeleted": 0
+  },
+  "validationErrors": 0,
+  "screens": [
+    {
+      "screenNumber": 1,
+      "screenName": "Customer List",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/customer/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/01-customer-list.json",
+        "screen-elements/sales/01-customer-list.md"
+      ],
+      "counts": {
+        "headings": 18,
+        "tableHeaders": 10,
+        "interactiveControlsInitial": 31,
+        "expandedSearchControls": 11,
+        "expandedColumnsControls": 14,
+        "rowActionMenuItems": 3,
+        "dialogs": 1,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 2,
+      "screenName": "Customer Add",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/customer/1/add",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/02-customer-add.json",
+        "screen-elements/sales/02-customer-add.md"
+      ],
+      "counts": {
+        "headings": 30,
+        "tableHeaders": 0,
+        "interactiveControlsInitial": 49,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 3,
+      "screenName": "Customer Edit",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/customer/1/edit/23",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/03-customer-edit.json",
+        "screen-elements/sales/03-customer-edit.md"
+      ],
+      "counts": {
+        "headings": 32,
+        "tableHeaders": 0,
+        "interactiveControlsInitial": 52,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 4,
+      "screenName": "Customer View",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/customer/1/view/23",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/04-customer-view.json",
+        "screen-elements/sales/04-customer-view.md"
+      ],
+      "counts": {
+        "headings": 19,
+        "tableHeaders": 0,
+        "interactiveControlsInitial": 32,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 5,
+      "screenName": "Sales Estimate List",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/salesestimate/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/05-sales-estimate-list.json",
+        "screen-elements/sales/05-sales-estimate-list.md"
+      ],
+      "counts": {
+        "headings": 28,
+        "tableHeaders": 9,
+        "interactiveControlsInitial": 40,
+        "expandedSearchControls": 14,
+        "expandedColumnsControls": 12,
+        "rowActionMenuItems": 3,
+        "dialogs": 1,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 6,
+      "screenName": "Sales Estimate Add",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/sales/salesestimate/1/add",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/06-sales-estimate-add.json",
+        "screen-elements/sales/06-sales-estimate-add.md"
+      ],
+      "counts": {
+        "headings": 41,
+        "tableHeaders": 8,
+        "interactiveControlsInitial": 69,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 7,
+      "screenName": "Sales Estimate Edit",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/salesestimate/1/edit/18",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/07-sales-estimate-edit.json",
+        "screen-elements/sales/07-sales-estimate-edit.md"
+      ],
+      "counts": {
+        "headings": 42,
+        "tableHeaders": 8,
+        "interactiveControlsInitial": 107,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 8,
+      "screenName": "Sales Estimate View",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/salesestimate/1/view/18",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/08-sales-estimate-view.json",
+        "screen-elements/sales/08-sales-estimate-view.md"
+      ],
+      "counts": {
+        "headings": 29,
+        "tableHeaders": 6,
+        "interactiveControlsInitial": 35,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 9,
+      "screenName": "Sales Order List",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/salesorder/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/09-sales-order-list.json",
+        "screen-elements/sales/09-sales-order-list.md"
+      ],
+      "counts": {
+        "headings": 28,
+        "tableHeaders": 17,
+        "interactiveControlsInitial": 40,
+        "expandedSearchControls": 19,
+        "expandedColumnsControls": 20,
+        "rowActionMenuItems": 4,
+        "dialogs": 1,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 10,
+      "screenName": "Sales Order Add",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/sales/salesorder/1/add",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/10-sales-order-add.json",
+        "screen-elements/sales/10-sales-order-add.md"
+      ],
+      "counts": {
+        "headings": 47,
+        "tableHeaders": 8,
+        "interactiveControlsInitial": 77,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 11,
+      "screenName": "Sales Order Edit",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/salesorder/1/edit/36",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/11-sales-order-edit.json",
+        "screen-elements/sales/11-sales-order-edit.md"
+      ],
+      "counts": {
+        "headings": 49,
+        "tableHeaders": 8,
+        "interactiveControlsInitial": 144,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 12,
+      "screenName": "Sales Order View",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/salesorder/1/view/36",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/12-sales-order-view.json",
+        "screen-elements/sales/12-sales-order-view.md"
+      ],
+      "counts": {
+        "headings": 29,
+        "tableHeaders": 6,
+        "interactiveControlsInitial": 36,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 13,
+      "screenName": "Sales Invoice List",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/salesinvoice/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/13-sales-invoice-list.json",
+        "screen-elements/sales/13-sales-invoice-list.md"
+      ],
+      "counts": {
+        "headings": 28,
+        "tableHeaders": 20,
+        "interactiveControlsInitial": 83,
+        "expandedSearchControls": 21,
+        "expandedColumnsControls": 23,
+        "rowActionMenuItems": 4,
+        "dialogs": 1,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 14,
+      "screenName": "Sales Invoice Add",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/sales/salesinvoice/1/add",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/14-sales-invoice-add.json",
+        "screen-elements/sales/14-sales-invoice-add.md"
+      ],
+      "counts": {
+        "headings": 49,
+        "tableHeaders": 8,
+        "interactiveControlsInitial": 77,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 15,
+      "screenName": "Sales Invoice Edit",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/sales/salesinvoice/1/edit/43",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/15-sales-invoice-edit.json",
+        "screen-elements/sales/15-sales-invoice-edit.md"
+      ],
+      "counts": {
+        "headings": 50,
+        "tableHeaders": 8,
+        "interactiveControlsInitial": 116,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 16,
+      "screenName": "Sales Invoice View",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/salesinvoice/1/view/6",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/16-sales-invoice-view.json",
+        "screen-elements/sales/16-sales-invoice-view.md"
+      ],
+      "counts": {
+        "headings": 29,
+        "tableHeaders": 6,
+        "interactiveControlsInitial": 37,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 17,
+      "screenName": "Sales Invoice Duplicate",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/sales/salesinvoice/1/duplicate/6",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/17-sales-invoice-duplicate.json",
+        "screen-elements/sales/17-sales-invoice-duplicate.md"
+      ],
+      "counts": {
+        "headings": 49,
+        "tableHeaders": 8,
+        "interactiveControlsInitial": 94,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 18,
+      "screenName": "Sales Payment List",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/advancepayment/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/18-sales-payment-list.json",
+        "screen-elements/sales/18-sales-payment-list.md"
+      ],
+      "counts": {
+        "headings": 28,
+        "tableHeaders": 16,
+        "interactiveControlsInitial": 41,
+        "expandedSearchControls": 17,
+        "expandedColumnsControls": 20,
+        "rowActionMenuItems": 2,
+        "dialogs": 0,
+        "toasts": 0
+      },
+      "notes": [
+        "Row action menu opened; no Delete option present on row 0."
+      ]
+    },
+    {
+      "screenNumber": 19,
+      "screenName": "Sales Payment Add",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/advancepayment/1/add",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/19-sales-payment-add.json",
+        "screen-elements/sales/19-sales-payment-add.md"
+      ],
+      "counts": {
+        "headings": 40,
+        "tableHeaders": 3,
+        "interactiveControlsInitial": 48,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 20,
+      "screenName": "Sales Payment View",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/advancepayment/1/view/15",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/20-sales-payment-view.json",
+        "screen-elements/sales/20-sales-payment-view.md"
+      ],
+      "counts": {
+        "headings": 29,
+        "tableHeaders": 0,
+        "interactiveControlsInitial": 33,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 21,
+      "screenName": "Sales Payment Return List",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/advancepaymentreturn/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/21-sales-payment-return-list.json",
+        "screen-elements/sales/21-sales-payment-return-list.md"
+      ],
+      "counts": {
+        "headings": 28,
+        "tableHeaders": 10,
+        "interactiveControlsInitial": 40,
+        "expandedSearchControls": 16,
+        "expandedColumnsControls": 13,
+        "rowActionMenuItems": 2,
+        "dialogs": 1,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 22,
+      "screenName": "Sales Payment Return Add",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/advancepaymentreturn/1/add",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/22-sales-payment-return-add.json",
+        "screen-elements/sales/22-sales-payment-return-add.md"
+      ],
+      "counts": {
+        "headings": 36,
+        "tableHeaders": 0,
+        "interactiveControlsInitial": 45,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 23,
+      "screenName": "Sales Payment Return View",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/advancepaymentreturn/1/view/57",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/23-sales-payment-return-view.json",
+        "screen-elements/sales/23-sales-payment-return-view.md"
+      ],
+      "counts": {
+        "headings": 29,
+        "tableHeaders": 0,
+        "interactiveControlsInitial": 33,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 24,
+      "screenName": "Customer Sales Invoice Return List",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/customersalesinvoicereturn/list/page/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/24-customer-sales-invoice-return-list.json",
+        "screen-elements/sales/24-customer-sales-invoice-return-list.md"
+      ],
+      "counts": {
+        "headings": 28,
+        "tableHeaders": 7,
+        "interactiveControlsInitial": 40,
+        "expandedSearchControls": 11,
+        "expandedColumnsControls": 11,
+        "rowActionMenuItems": 3,
+        "dialogs": 1,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 25,
+      "screenName": "Customer Sales Invoice Add",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/sales/customersalesinvoicereturn/1/add",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/25-customer-sales-invoice-add.json",
+        "screen-elements/sales/25-customer-sales-invoice-add.md"
+      ],
+      "counts": {
+        "headings": 34,
+        "tableHeaders": 9,
+        "interactiveControlsInitial": 57,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 26,
+      "screenName": "Customer Sales Invoice Edit",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/sales/customersalesinvoicereturn/1/edit/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/26-customer-sales-invoice-edit.json",
+        "screen-elements/sales/26-customer-sales-invoice-edit.md"
+      ],
+      "counts": {
+        "headings": 35,
+        "tableHeaders": 9,
+        "interactiveControlsInitial": 68,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    },
+    {
+      "screenNumber": 27,
+      "screenName": "Customer Sales Invoice View",
+      "url": "https://lbscsv2react.accozen.co.in/v2/#/sales/customersalesinvoicereturn/1/view/1",
+      "verifiedBeta2": true,
+      "files": [
+        "screen-elements/sales/27-customer-sales-invoice-view.json",
+        "screen-elements/sales/27-customer-sales-invoice-view.md"
+      ],
+      "counts": {
+        "headings": 34,
+        "tableHeaders": 9,
+        "interactiveControlsInitial": 59,
+        "dialogs": 0,
+        "toasts": 0
+      }
+    }
+  ]
+}

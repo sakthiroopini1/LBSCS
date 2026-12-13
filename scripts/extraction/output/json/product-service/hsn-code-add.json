@@ -1,0 +1,239 @@
+{
+  "id": "hsn-code-add",
+  "screenName": "HSN Code Add",
+  "group": "HSN Code",
+  "type": "add",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/setting/hsncode/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/setting/hsncode/1/add",
+  "status": "OK",
+  "issues": [
+    "Empty SAVE showed no inline or toast validation text"
+  ],
+  "dom": {
+    "found": true,
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/setting/hsncode/1/add",
+    "pageTitle": "LBSCS",
+    "breadcrumbText": "",
+    "bodyTextLength": 382,
+    "headings": [
+      {
+        "tag": "h6",
+        "text": "HSN Code: Add"
+      },
+      {
+        "tag": "h6",
+        "text": "HSN Code: *"
+      },
+      {
+        "tag": "h6",
+        "text": "Type*"
+      },
+      {
+        "tag": "h6",
+        "text": "Description *"
+      }
+    ],
+    "tabs": [],
+    "tableHeaders": [],
+    "paginationText": "",
+    "interactiveControls": [
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "BACK",
+        "labelText": "",
+        "nearestHeading": "HSN Code: Add",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "BACK",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "inputType": "text",
+        "name": "Enter HSN Code",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter HSN Code",
+        "testId": "",
+        "stableId": "text-field-hsn_code",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter HSN Code' })"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Select Type",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "textarea",
+        "role": "textbox",
+        "inputType": "textarea",
+        "name": "Enter Description",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter Description",
+        "testId": "",
+        "stableId": "text-field-description",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter Description' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "RESET",
+        "labelText": "",
+        "nearestHeading": "HSN Code: *",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "RESET",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "SAVE",
+        "labelText": "",
+        "nearestHeading": "HSN Code: *",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "SAVE",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+      }
+    ],
+    "dateGroups": [],
+    "toasts": [],
+    "hasMain": true
+  },
+  "dropdowns": [
+    {
+      "kind": "mui-select",
+      "name": "Type*",
+      "nearestHeading": "Type*",
+      "currentValue": "Select Type",
+      "options": [
+        {
+          "text": "Select Type",
+          "disabled": true
+        },
+        {
+          "text": "Product",
+          "disabled": false
+        },
+        {
+          "text": "Service",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 3,
+      "hasMore": false
+    }
+  ],
+  "listExtras": null,
+  "conditionalProbes": [],
+  "inputAnomalies": [],
+  "emptySaveValidation": {
+    "tested": true,
+    "urlAfterSave": "https://lbscsv2react.accozen.co.in/v2/#/setting/hsncode/1/add",
+    "toasts": [],
+    "inlineErrors": [],
+    "invalidFields": [
+      {
+        "field": "Enter HSN Code",
+        "message": ""
+      },
+      {
+        "field": "Enter Description",
+        "message": ""
+      }
+    ]
+  },
+  "screenshotPath": "extraction/screenshots/product-service/hsn-code-add.png"
+}

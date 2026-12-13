@@ -1,0 +1,364 @@
+{
+  "id": "bundle-config-edit",
+  "screenName": "Bundle Configuration Edit",
+  "group": "Bundle Configuration",
+  "type": "edit",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/product-service/bundleconfig/1/edit/7",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/product-service/bundleconfig/1/edit/7",
+  "status": "OK",
+  "issues": [],
+  "dom": {
+    "found": true,
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/product-service/bundleconfig/1/edit/7",
+    "pageTitle": "LBSCS",
+    "breadcrumbText": "",
+    "bodyTextLength": 337,
+    "headings": [
+      {
+        "tag": "h6",
+        "text": "Bundle Configuration Edit"
+      },
+      {
+        "tag": "h6",
+        "text": "Bundle Items"
+      }
+    ],
+    "tabs": [],
+    "tableHeaders": [
+      "Bundle Items",
+      "ID",
+      "PRODUCT NAME",
+      "TARGET UNIT",
+      "QTY",
+      "UOM"
+    ],
+    "paginationText": "",
+    "interactiveControls": [
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "BACK",
+        "labelText": "",
+        "nearestHeading": "Bundle Configuration Edit",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "BACK",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Search Product",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Search Product",
+        "testId": "",
+        "stableId": "autocomplete-product_name",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": true,
+        "colIndex": 1,
+        "columnHeader": "ID",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Search Product' })"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Target Unit",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": true,
+        "colIndex": 2,
+        "columnHeader": "PRODUCT NAME",
+        "unlabelledCell": true,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "inputType": "text",
+        "name": "Qty",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Qty",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": true,
+        "colIndex": 3,
+        "columnHeader": "TARGET UNIT",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Qty' })"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": true,
+        "readOnly": false,
+        "defaultValue": "UOM",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": true,
+        "colIndex": 4,
+        "columnHeader": "QTY",
+        "unlabelledCell": true,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "RESET",
+        "labelText": "",
+        "nearestHeading": "Bundle Items",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "RESET",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "SAVE",
+        "labelText": "",
+        "nearestHeading": "Bundle Items",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "SAVE",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+      }
+    ],
+    "dateGroups": [],
+    "toasts": [],
+    "hasMain": true
+  },
+  "dropdowns": [
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Search Product",
+      "nearestHeading": "",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "AC Cabin Filter (AC-FLT-CAB-001)",
+          "disabled": false
+        },
+        {
+          "text": "AC Compressor (AC-COMP-001)",
+          "disabled": false
+        },
+        {
+          "text": "AC Condenser (AC-COND-001)",
+          "disabled": false
+        },
+        {
+          "text": "Air Filter (FLT-AIR-001)",
+          "disabled": false
+        },
+        {
+          "text": "Alternator (ALT-001)",
+          "disabled": false
+        },
+        {
+          "text": "Alternator Belt (BLT-ALT-001)",
+          "disabled": false
+        },
+        {
+          "text": "Amul Milk (101)",
+          "disabled": false
+        },
+        {
+          "text": "Battery 12V 35Ah (BAT-12V-35)",
+          "disabled": false
+        },
+        {
+          "text": "Brake Disc – Front (BRK-DISC-FR-001)",
+          "disabled": false
+        },
+        {
+          "text": "Brake Fluid DOT 4 – 500ml (BRK-FLD-DOT4)",
+          "disabled": false
+        },
+        {
+          "text": "Cabin Air Filter (FLT-CAB-001)",
+          "disabled": false
+        },
+        {
+          "text": "Car Horn Set (HRN-SET-001)",
+          "disabled": false
+        },
+        {
+          "text": "Clutch Master Cylinder (CLT-MST-001)",
+          "disabled": false
+        },
+        {
+          "text": "Clutch Plate (CLT-PLT-001)",
+          "disabled": false
+        },
+        {
+          "text": "Clutch Release Bearing (CLT-BRG-001)",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 52,
+      "hasMore": true
+    },
+    {
+      "kind": "mui-select",
+      "name": "combobox#DIV",
+      "nearestHeading": "",
+      "currentValue": "Target Unit",
+      "options": [
+        {
+          "text": "Select",
+          "disabled": true
+        },
+        {
+          "text": "Box_2917",
+          "disabled": false
+        },
+        {
+          "text": "EditUom_3120_1",
+          "disabled": false
+        },
+        {
+          "text": "Pkts_3732",
+          "disabled": false
+        },
+        {
+          "text": "Note_3718",
+          "disabled": false
+        },
+        {
+          "text": "UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU",
+          "disabled": false
+        },
+        {
+          "text": "123_278",
+          "disabled": false
+        },
+        {
+          "text": "Trim_0596",
+          "disabled": false
+        },
+        {
+          "text": "Kg",
+          "disabled": false
+        },
+        {
+          "text": "Ton_1963",
+          "disabled": false
+        },
+        {
+          "text": "Kg_2412",
+          "disabled": false
+        },
+        {
+          "text": "Kg",
+          "disabled": false
+        },
+        {
+          "text": "A@k",
+          "disabled": false
+        },
+        {
+          "text": "Ton",
+          "disabled": false
+        },
+        {
+          "text": "PCS",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 16,
+      "hasMore": true
+    }
+  ],
+  "listExtras": null,
+  "conditionalProbes": [],
+  "inputAnomalies": [],
+  "emptySaveValidation": null,
+  "screenshotPath": "extraction/screenshots/product-service/bundle-config-edit.png"
+}

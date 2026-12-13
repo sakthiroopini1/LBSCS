@@ -1,0 +1,25 @@
+Bank & Cash Extraction Run — 2026-12-12T03:29:46.257Z
+id | screenName | status | controls | dropdowns | issues
+--------------------------------------------------------------------------------------------------------------
+account-list | Account List | OK | 26 | 1 | ok
+account-add | Account Add | OK | 16 | 2 | Empty SAVE showed no inline or toast validation text
+account-edit | Account Edit | OK | 19 | 1 | ok
+account-balance-list | Account Balance List | OK | 2 | 0 | ok
+expense-list | Expense List | OK | 60 | 1 | ok
+expense-add | Expense Add | OK | 17 | 7 | Empty SAVE showed no inline or toast validation text
+expense-view | Expense View | OK | 2 | 0 | ok
+journal-list | Journal List | OK | 9 | 1 | ok
+journal-add | Journal Add | OK | 14 | 5 | Empty SAVE showed no inline or toast validation text
+journal-view | Journal View | OK | 1 | 0 | ok
+internal-bank-list | Internal Bank List | OK | 58 | 1 | ok
+internal-bank-add | Internal Bank Add | OK | 17 | 4 | Empty SAVE showed no inline or toast validation text
+internal-bank-view | Internal Bank View | OK | 1 | 0 | ok
+debit-note-list | Debit Note List | OK | 11 | 1 | ok
+debit-note-add | Debit Note Add | OK | 11 | 2 | Empty SAVE showed no inline or toast validation text
+debit-note-view | Debit Note View | OK | 1 | 0 | ok
+credit-note-list | Credit Note List | OK | 33 | 1 | ok
+credit-note-add | Credit Note Add | OK | 11 | 2 | Empty SAVE showed no inline or toast validation text
+credit-note-view | Credit Note View | OK | 1 | 0 | ok
+coa-list | CoA List | OK | 60 | 1 | ok
+coa-add | CoA Add | OK | 7 | 1 | Empty SAVE showed no inline or toast validation text
+Total elapsed: 110.7s

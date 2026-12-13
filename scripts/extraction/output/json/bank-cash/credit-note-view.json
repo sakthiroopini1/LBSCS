@@ -1,0 +1,79 @@
+{
+  "id": "credit-note-view",
+  "screenName": "Credit Note View",
+  "group": "Credit Note",
+  "type": "view",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/creditnote/1/view/149",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/creditnote/1/view/149",
+  "status": "OK",
+  "issues": [],
+  "dom": {
+    "found": true,
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/creditnote/1/view/149",
+    "pageTitle": "Credit Note | LBSCS",
+    "breadcrumbText": "",
+    "bodyTextLength": 418,
+    "headings": [
+      {
+        "tag": "h6",
+        "text": "Credit Note View"
+      }
+    ],
+    "tabs": [],
+    "tableHeaders": [],
+    "paginationText": "",
+    "interactiveControls": [
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "BACK",
+        "labelText": "",
+        "nearestHeading": "Credit Note View",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "BACK",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+      }
+    ],
+    "dateGroups": [],
+    "toasts": [],
+    "hasMain": true
+  },
+  "viewFields": [
+    "Credit Note View",
+    "BACK",
+    "Date",
+    "2026/12/10",
+    "Company Name",
+    "Sakthi Super Market",
+    "Customer Name",
+    "Sakthi Roopini K",
+    "Total Amount",
+    "87600.00",
+    "Prefix",
+    "-",
+    "Comments",
+    "Payment Receipt created for invoice return #invoiceId:0"
+  ],
+  "dropdowns": [],
+  "listExtras": null,
+  "conditionalProbes": [],
+  "inputAnomalies": [],
+  "emptySaveValidation": null,
+  "screenshotPath": "scripts/extraction/output/screenshots/bank-cash/credit-note-view.png"
+}

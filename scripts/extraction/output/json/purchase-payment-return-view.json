@@ -1,0 +1,97 @@
+{
+  "id": "purchase-payment-return-view",
+  "screenName": "Purchase Payment Return View",
+  "group": "Purchase Payment Return",
+  "type": "view",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchasepaymentreturn/1/view/124",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchasepaymentreturn/1/view/124",
+  "verifiedBeta2": true,
+  "extractedAt": "2026-12-10T11:35:09.147Z",
+  "pageTitle": "Purchase | LBSCS",
+  "breadcrumbText": "",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Purchase Payment Return View",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Purchase Payment Return View' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Advance",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Advance' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Refund Date",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Refund Date' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Balance Amount",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Balance Amount' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Amount",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Amount' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Accounts",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Accounts' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Payment Mode",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Payment Mode' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Description",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Description' })"
+    }
+  ],
+  "tableHeaders": [],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "nearestHeading": "Purchase Payment Return View",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    }
+  ],
+  "dateGroups": [],
+  "toasts": [],
+  "notes": []
+}

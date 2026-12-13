@@ -1,0 +1,10 @@
+Inventory Stock - https://lbscsv2react.accozen.co.in/v2/#/inventorystock/list/page/1
+Stock Adjustment List - https://lbscsv2react.accozen.co.in/v2/#/stockadjustment/list/page/1
+Stock Adjustment Add - https://lbscsv2react.accozen.co.in/v2/#/inventory/stockadjustment/1/add
+Stock Wastage List - https://lbscsv2react.accozen.co.in/v2/#/stockwastage/list/page/1
+Stock Wastage Add - https://lbscsv2react.accozen.co.in/v2/#/inventory/stockwastage/1/add
+Inventory Transit List - https://lbscsv2react.accozen.co.in/v2/#/inventorytransit/list/page/1
+Inventory Transit Add - https://lbscsv2react.accozen.co.in/v2/#/inventory/inventorytransit/1/add
+Inventory Transit View - https://lbscsv2react.accozen.co.in/v2/#/inventorytransit/1/view/19
+Exceed Min Stock Product - https://lbscsv2react.accozen.co.in/v2/#/minstock/list/page/1
+Stock Trace - https://lbscsv2react.accozen.co.in/v2/#/stocktrace/list/page/1

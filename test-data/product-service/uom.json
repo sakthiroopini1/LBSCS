@@ -1,0 +1,18 @@
+{
+  "positive": {
+    "namePrefix": "QA_UOM_",
+    "notes": "Created by Playwright automation"
+  },
+  "edit": {
+    "updatedNotes": "Updated UOM notes"
+  },
+  "negative": {
+    "whitespaceOnly": "   ",
+    "nonExistentSearch": "ZZZ_NO_SUCH_UOM_999"
+  },
+  "edge": {
+    "spacedName": "  QA_UOM_SPACE  ",
+    "specialCharsName": "UOM_@#$_1",
+    "longText": "LongUOM_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890"
+  }
+}

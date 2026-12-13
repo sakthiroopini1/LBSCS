@@ -1,0 +1,54 @@
+Purchase 
+Purchase Invoice
+
+type : Transaction
+depends_on : Purchase Order
+purpose : To enter the bills received from the Vendor mentioned as Bill From
+key_rules: 
+1.Bill from lists only the customer master entry where Purchase is selected. 
+2.Invoice Prefix can be chosen as EST or 20.
+3. Is Flatted Discount behaves similar to Sales Invoice.Upon selecting the checkbox it will show a dropdown to select % or Amount. If % is selected then the value should not exceed 100 and if it is amount decimal 
+4. In TCS select Purchase Tax
+5. Default Cost Center is Sivakasi but can also choose Main Branch if needed. 
+6. If product is chosen before bill from dropdown then a popup will be shown prompting to select Ok. 
+7. If a product is duplicated then a popup will be shown prompting to select Ok
+8. Address and Tax No are auto filled based on the customer master data entry. 
+9. The Make Payment button works similar to Sales Invoice 
+10. Need to check Multi Currency with USD and INR. Use Sakthi USD Customer for USD checking and Balaji for INR checking
+11. Advance Balance amount is less than payment amount. Please select different advance amount - Toast appears when Advance amount is less than Balance
+
+Purchase Invoice Add https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseinvoice/1/add
+Purchase Invoice Edit https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseinvoice/1/edit/7
+Purchase Invoice List https://lbscsv2react.accozen.co.in/v2/#/purchaseinvoice/list/page/1
+Purchase Invoice View https://lbscsv2react.accozen.co.in/v2/#/purchaseinvoice/1/view/7
+
+Purchase Payment
+type : Transaction
+depends_on : Purchase Order and Purchase Invoice
+purpose : To enter the payments made to the vendor 
+key_rules: 
+If Payment is made for a Purchase Order and if the vendor has 2 or more Purchase Order open then we need to select from the table below Pending Purchase Order. 
+Accounts are chosen based on the currency selected. 
+
+Purchase Payment Add https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseAdvPayReceipt/1/add
+Purchase Payment List https://lbscsv2react.accozen.co.in/v2/#/purchaseAdvPayReceipt/list/page/1
+Purchase Payment View https://lbscsv2react.accozen.co.in/v2/#/purchaseAdvPayReceipt/1/view/133
+
+Purchase Payment
+type : Transaction
+depends_on : Purchase Payment
+purpose : To enter the payments received from the vendor
+key_rules:
+Advance / Debit Note mentions the advance paid to the vendor. 
+Balance amount automatically fills based on the remaining unutilised amount
+
+Purchase Payment Return Add https://lbscsv2react.accozen.co.in/v2/#/purchase/purchasepaymentreturn/1/add
+Purchase Payment Return List https://lbscsv2react.accozen.co.in/v2/#/purchasepaymentreturn/list/page/1
+Purchase Payment Return View https://lbscsv2react.accozen.co.in/v2/#/purchasepaymentreturn/1/view/124
+
+Good Received Note
+
+Good Received Note Add  https://lbscsv2react.accozen.co.in/v2/#/purchase/goodsReceivedNote/1/add
+Good Received Note Edit https://lbscsv2react.accozen.co.in/v2/#/purchase/goodsReceivedNote/1/edit/3
+Good Received Note List https://lbscsv2react.accozen.co.in/v2/#/goodsReceivedNote/list/page/1
+Good Received Note View https://lbscsv2react.accozen.co.in/v2/#/purchase/goodsReceivedNote/1/view/3

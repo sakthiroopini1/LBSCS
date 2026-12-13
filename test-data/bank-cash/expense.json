@@ -1,0 +1,26 @@
+{
+  "positive": {
+    "currencyINR": "INR",
+    "currencyUSD": "USD",
+    "paymentModeCash": "Cash",
+    "paymentModeCheque": "Cheque",
+    "costCenter": "Sivakasi",
+    "descriptionPrefix": "QA_BC_EXP_",
+    "amount": "125.50",
+    "saveAndAddNewAmount": "45.25",
+    "date": { "year": "2026", "month": "12", "day": "12" },
+    "viewExpectedLabels": ["Paid Through", "Cost Center", "Date", "Description", "Amount"]
+  },
+  "negative": {
+    "negativeAmount": "-5",
+    "zeroAmount": "0",
+    "nonExistentSearch": "ZZZ_NONEXISTENT_EXP_999999"
+  },
+  "edge": {
+    "spacedDescription": "   QA Spaced Expense Description   ",
+    "specialCharsDescription": "QA_Exp_!@#$%^&*()_<>",
+    "longDescription": "QA_LONG_EXPENSE_DESC_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_END",
+    "expectedHeaders": ["DATE", "PARTICULAR", "COST CENTER", "EXPENSE ACCOUNT", "CREATED BY", "AMOUNT", "PAID TO", "ACTION"],
+    "expectedRowActions": ["View", "Delete"]
+  }
+}

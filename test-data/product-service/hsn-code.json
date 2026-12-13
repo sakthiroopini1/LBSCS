@@ -1,0 +1,20 @@
+{
+  "positive": {
+    "typeProduct": "Product",
+    "typeService": "Service",
+    "hsnCode": "848180",
+    "description": "Industrial valves and spares"
+  },
+  "edit": {
+    "updatedDescription": "Updated HSN description"
+  },
+  "negative": {
+    "nonNumericHsn": "ABC!@#",
+    "nonExistentSearch": "ZZZ_NO_SUCH_HSN_999"
+  },
+  "edge": {
+    "spacedDescription": "  Spaced HSN Desc  ",
+    "longHsnCode": "84818099001234567890",
+    "longDescription": "LongHSNDesc_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890"
+  }
+}

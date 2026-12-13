@@ -1,0 +1,879 @@
+{
+  "id": "expense-add",
+  "screenName": "Expense Add",
+  "group": "Expense",
+  "type": "add",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/expense/transexpense/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/expense/transexpense/1/add",
+  "status": "OK",
+  "issues": [
+    "Empty SAVE showed no inline or toast validation text"
+  ],
+  "dom": {
+    "found": true,
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/expense/transexpense/1/add",
+    "pageTitle": "LBSCS",
+    "breadcrumbText": "",
+    "bodyTextLength": 605,
+    "headings": [
+      {
+        "tag": "h6",
+        "text": "Expense Add"
+      },
+      {
+        "tag": "h6",
+        "text": "Paid Through*"
+      },
+      {
+        "tag": "h6",
+        "text": "Payment Mode*"
+      },
+      {
+        "tag": "h6",
+        "text": "Cost Center*"
+      },
+      {
+        "tag": "h6",
+        "text": "Expense Account"
+      },
+      {
+        "tag": "h6",
+        "text": "Date *"
+      },
+      {
+        "tag": "h6",
+        "text": "Description *"
+      },
+      {
+        "tag": "h6",
+        "text": "Category"
+      },
+      {
+        "tag": "h6",
+        "text": "Amount *"
+      },
+      {
+        "tag": "h6",
+        "text": "Paid To"
+      },
+      {
+        "tag": "h6",
+        "text": "Expenses List"
+      }
+    ],
+    "tabs": [],
+    "tableHeaders": [],
+    "paginationText": "",
+    "interactiveControls": [
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "BACK",
+        "labelText": "",
+        "nearestHeading": "Expense Add",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "BACK",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Choose An Account",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Select Payment",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Select Cost Center",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Select Ledger Header",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Select Ledger Header",
+        "testId": "",
+        "stableId": "autocomplete-acode",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Select Ledger Header' })"
+      },
+      {
+        "tag": "span",
+        "role": "spinbutton",
+        "inputType": "",
+        "name": "Year",
+        "labelText": "Year",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": ":r82:-year",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "YYYY",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Year' })"
+      },
+      {
+        "tag": "span",
+        "role": "spinbutton",
+        "inputType": "",
+        "name": "Month",
+        "labelText": "Month",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": ":r82:-month",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "MM",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Month' })"
+      },
+      {
+        "tag": "span",
+        "role": "spinbutton",
+        "inputType": "",
+        "name": "Day",
+        "labelText": "Day",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": ":r82:-day",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "DD",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Day' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "Choose date",
+        "labelText": "Choose date",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'Choose date' })"
+      },
+      {
+        "tag": "textarea",
+        "role": "textbox",
+        "inputType": "textarea",
+        "name": "Enter Description",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter Description",
+        "testId": "",
+        "stableId": "text-field-particulars",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter Description' })"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Select Category",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Select Category",
+        "testId": "",
+        "stableId": "autocomplete-account_category",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Select Category' })"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "INR",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-standard')"
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "inputType": "number",
+        "name": "Enter Amount",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter Amount",
+        "testId": "",
+        "stableId": "outlined-currency",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Enter Amount' })"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Choose Customer Detail",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Choose Customer Detail",
+        "testId": "",
+        "stableId": "autocomplete-paid_to_customer_id",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Choose Customer Detail' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "RESET",
+        "labelText": "",
+        "nearestHeading": "Paid Through*",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "RESET",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "SAVE",
+        "labelText": "",
+        "nearestHeading": "Paid Through*",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "SAVE",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "SAVE & ADD NEW",
+        "labelText": "",
+        "nearestHeading": "Paid Through*",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "SAVE & ADD NEW",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'SAVE & ADD NEW' })"
+      }
+    ],
+    "dateGroups": [
+      {
+        "groupLabel": "",
+        "required": false
+      }
+    ],
+    "toasts": [],
+    "hasMain": true
+  },
+  "viewFields": [],
+  "dropdowns": [
+    {
+      "kind": "mui-select",
+      "name": "Paid Through*",
+      "nearestHeading": "Paid Through*",
+      "currentValue": "Choose An Account",
+      "options": [
+        {
+          "text": "Choose An Account",
+          "disabled": true
+        },
+        {
+          "text": "vimal",
+          "disabled": false
+        },
+        {
+          "text": "Test bew",
+          "disabled": false
+        },
+        {
+          "text": "Test Account",
+          "disabled": false
+        },
+        {
+          "text": "INR Bank 2",
+          "disabled": false
+        },
+        {
+          "text": "INR BANK 1",
+          "disabled": false
+        },
+        {
+          "text": "creditNote",
+          "disabled": false
+        },
+        {
+          "text": "debitNote",
+          "disabled": false
+        },
+        {
+          "text": "Petty Cash",
+          "disabled": false
+        },
+        {
+          "text": "Bank of Maharastra",
+          "disabled": false
+        },
+        {
+          "text": "Boi account",
+          "disabled": false
+        },
+        {
+          "text": "Bank",
+          "disabled": false
+        },
+        {
+          "text": "Undeposited Fund",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 13,
+      "hasMore": false
+    },
+    {
+      "kind": "mui-select",
+      "name": "Payment Mode*",
+      "nearestHeading": "Payment Mode*",
+      "currentValue": "Cash",
+      "options": [
+        {
+          "text": "Select Payment",
+          "disabled": true
+        },
+        {
+          "text": "QR Code / UPI",
+          "disabled": false
+        },
+        {
+          "text": "Cheque",
+          "disabled": false
+        },
+        {
+          "text": "Cash",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 4,
+      "hasMore": false
+    },
+    {
+      "kind": "mui-select",
+      "name": "Cost Center*",
+      "nearestHeading": "Cost Center*",
+      "currentValue": "Sivakasi",
+      "options": [
+        {
+          "text": "Select Cost Center",
+          "disabled": true
+        },
+        {
+          "text": "transit",
+          "disabled": false
+        },
+        {
+          "text": "Chennai",
+          "disabled": false
+        },
+        {
+          "text": "Main Branch",
+          "disabled": false
+        },
+        {
+          "text": "Sivakasi",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 5,
+      "hasMore": false
+    },
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Select Ledger Header",
+      "nearestHeading": "Expense Account",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "Direct Expense",
+          "disabled": false
+        },
+        {
+          "text": "Indirect Expense",
+          "disabled": false
+        },
+        {
+          "text": "Misc Expense",
+          "disabled": false
+        },
+        {
+          "text": "Purchase A/C",
+          "disabled": false
+        },
+        {
+          "text": "Sales Return A/C",
+          "disabled": false
+        },
+        {
+          "text": "Sales Discount",
+          "disabled": false
+        },
+        {
+          "text": "Operating Expenses",
+          "disabled": false
+        },
+        {
+          "text": "Salary Expense",
+          "disabled": false
+        },
+        {
+          "text": "Rent Expense",
+          "disabled": false
+        },
+        {
+          "text": "Electricity Expense",
+          "disabled": false
+        },
+        {
+          "text": "Fuel Expense - Madurai",
+          "disabled": false
+        },
+        {
+          "text": "Employee Salary",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 12,
+      "hasMore": false
+    },
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Select Category",
+      "nearestHeading": "Category",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "Electricity Bills",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 1,
+      "hasMore": false
+    },
+    {
+      "kind": "mui-select",
+      "name": "Amount *",
+      "nearestHeading": "Amount *",
+      "currentValue": "INR",
+      "options": [
+        {
+          "text": "ZAR — Rand",
+          "disabled": false
+        },
+        {
+          "text": "YER — Yemeni Rial",
+          "disabled": false
+        },
+        {
+          "text": "XOF — CFA Franc BCEAO",
+          "disabled": false
+        },
+        {
+          "text": "XAF — CFA Franc BEAC",
+          "disabled": false
+        },
+        {
+          "text": "VND — Dong",
+          "disabled": false
+        },
+        {
+          "text": "UYU — Peso Uruguayo",
+          "disabled": false
+        },
+        {
+          "text": "USD — United States Dollar",
+          "disabled": false
+        },
+        {
+          "text": "UGX — Uganda Shilling",
+          "disabled": false
+        },
+        {
+          "text": "UAH — Hryvnia",
+          "disabled": false
+        },
+        {
+          "text": "TZS — Tanzanian Shilling",
+          "disabled": false
+        },
+        {
+          "text": "TWD — New Taiwan Dollar",
+          "disabled": false
+        },
+        {
+          "text": "TRY — Turkish Lira",
+          "disabled": false
+        },
+        {
+          "text": "THB — Baht",
+          "disabled": false
+        },
+        {
+          "text": "SGD — Singapore Dollar",
+          "disabled": false
+        },
+        {
+          "text": "SEK — Swedish Krona",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 118,
+      "hasMore": true
+    },
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Choose Customer Detail",
+      "nearestHeading": "Paid To",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "XM-01 | Sales Invoice -> Payment -> Inventory | Customer | created by automation XM-01 Cust 0360978370 83 9360978401 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "XM-01 | Sales Invoice -> Payment -> Inventory | Customer | created by automation XM-01 Cust 0327487230 82 9327487201 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU130 Edit Seed Customer 81 9009690801 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU130 Edit Seed Customer 80 9004332301 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU048 Email Whatsapp 79 9999999002 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "Double Click Edit Co CU130 Edit Seed Customer 78 9996565307 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "Max Data Enterprises CU124 Max Data 20-2 9994926002 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU039 Secondary Phone 77 9994321515 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU105 Purchase Only 76 9995172306 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU038 Primary Phone 75 9994321515 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU104 Sales Only 74 9993211905 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU027 Future DOB 73 9991920113 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU025 Past DOB 72 9990342612 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU096 Same Address 71 9990049603 Sivakasi 626123",
+          "disabled": false
+        },
+        {
+          "text": "CU087 Fin Cust 70 9989917904 Sivakasi",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 64,
+      "hasMore": true
+    }
+  ],
+  "listExtras": null,
+  "conditionalProbes": [],
+  "inputAnomalies": [
+    {
+      "field": "Enter Amount",
+      "type": "number",
+      "issue": "Numeric field accepted negative value \"-5\""
+    }
+  ],
+  "emptySaveValidation": {
+    "tested": true,
+    "urlAfterSave": "https://lbscsv2react.accozen.co.in/v2/#/expense/transexpense/1/add",
+    "toasts": [],
+    "inlineErrors": [],
+    "invalidFields": [
+      {
+        "field": "Enter Description",
+        "message": ""
+      },
+      {
+        "field": "Enter Amount",
+        "message": ""
+      }
+    ]
+  },
+  "screenshotPath": "scripts/extraction/output/screenshots/bank-cash/expense-add.png"
+}

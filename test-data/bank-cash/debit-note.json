@@ -1,0 +1,19 @@
+{
+  "positive": {
+    "amount": "150.50",
+    "commentsPrefix": "QA_BC_DN_",
+    "viewExpectedLabels": ["Date", "Company Name", "Customer Name", "Total Amount", "Prefix", "Comments"]
+  },
+  "negative": {
+    "negativeAmount": "-5",
+    "zeroAmount": "0",
+    "nonExistentSearch": "ZZZ_NONEXISTENT_DN_999999"
+  },
+  "edge": {
+    "spacedComments": "   QA Spaced Debit Note Comment   ",
+    "specialCharsComments": "QA_DN_!@#$%^&*()",
+    "longComments": "QA_LONG_DN_COMMENT_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_0123456789_END",
+    "expectedHeaders": ["ID", "DATE", "COMPANY", "CUSTOMER", "TOTAL AMOUNT", "USED AMOUNT", "BALANCE AMOUNT", "COMMENTS", "ACTION"],
+    "expectedRowActions": ["View"]
+  }
+}

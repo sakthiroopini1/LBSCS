@@ -1,0 +1,255 @@
+{
+  "screenName": "Exceed Min Stock Product",
+  "screenNumber": 9,
+  "url": "https://lbscsv2react.accozen.co.in/v2/#/minstock/list/page/1",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/minstock/list/page/1",
+  "verifiedBeta2": true,
+  "pageTitle": "Exceed Min Stock Product | LBSCS",
+  "breadcrumbText": "Exceed Min Stock Product",
+  "extractedAt": "2026-12-08T10:19:45.747Z",
+  "headings": [],
+  "tableHeaders": [
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "ID",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'ID' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "PRODUCT NAME",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PRODUCT NAME' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "COST CENTER",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'COST CENTER' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "SKU",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'SKU' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "MINIMUM QUANTITY",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'MINIMUM QUANTITY' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "CURRENT STOCK",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'CURRENT STOCK' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open drawer",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open drawer' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open more menu",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open more menu' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Search",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Search' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Columns",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Columns' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "PRINT",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'PRINT' })"
+    }
+  ],
+  "expandedPanels": {
+    "searchFilterPanel": {
+      "trigger": "page.getByRole('button', { name: 'Search' })",
+      "headings": [],
+      "interactiveControls": [
+        {
+          "tag": "input",
+          "type": "text",
+          "role": "combobox",
+          "name": "Product Name",
+          "placeholder": "Product Name",
+          "id": "filter-id",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('combobox', { name: 'Product Name' })"
+        },
+        {
+          "tag": "div",
+          "role": "combobox",
+          "name": "All Cost Center",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('combobox', { name: 'All Cost Center' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Reset",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('button', { name: 'Reset' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Search",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('button', { name: 'Search' })"
+        }
+      ]
+    },
+    "columnsPanel": {
+      "trigger": "page.getByRole('button', { name: 'Columns' })",
+      "containerRole": "tooltip",
+      "panelTitleText": "Customize Columns",
+      "headings": [],
+      "interactiveControls": [
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('tooltip').getByRole('button').first()"
+        },
+        {
+          "tag": "input",
+          "type": "search",
+          "role": "searchbox",
+          "name": "Search",
+          "placeholder": "Search",
+          "id": ":ruc:",
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('searchbox', { name: 'Search' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "ID",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'ID' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "PRODUCT NAME",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'PRODUCT NAME' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "COST CENTER",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'COST CENTER' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "SKU",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'SKU' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "MINIMUM QUANTITY",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'MINIMUM QUANTITY' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "CURRENT STOCK",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'CURRENT STOCK' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "Show/Hide All",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'Show/Hide All' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Reset",
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('button', { name: 'Reset' })"
+        }
+      ]
+    }
+  },
+  "toasts": [],
+  "notes": [
+    "No data row action button found on list screen."
+  ]
+}

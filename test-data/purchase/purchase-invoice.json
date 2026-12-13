@@ -1,0 +1,72 @@
+{
+  "vendors": {
+    "usd": {
+      "name": "Sakthi USD Customer",
+      "currencySymbol": "$",
+      "expectedTaxNo": "33RTHYU5678R5T"
+    },
+    "inr": {
+      "name": "Kannan",
+      "currencySymbol": "₹",
+      "expectedTaxNo": "33AAACH7409R1Z8"
+    }
+  },
+  "defaults": {
+    "costCenter": "Sivakasi",
+    "alternateCostCenter": "Main Branch",
+    "tcs": "Purchase Tax",
+    "prefixes": ["EST", "20"]
+  },
+  "positive": {
+    "invoiceNo": "INV-2026-001",
+    "freeTextInvoiceNo": "ABC-!@#-99",
+    "itemSearch": "AC Compressor",
+    "qty": "2",
+    "price": "1500",
+    "discountPercent": "10",
+    "flattedDiscountPercent": "15",
+    "flattedDiscountAmount": "250.50",
+    "negativeRoundOff": "-0.50"
+  },
+  "negative": {
+    "flattedDiscountPercentOver100": "105",
+    "negativeQty": "-5",
+    "alphaQty": "abc",
+    "specialCharsQty": "!@#$%"
+  },
+  "edge": {
+    "leadingTrailingSpacesInvoiceNo": "  INV-SPACE-01  ",
+    "zeroQty": "0",
+    "decimalFlattedAmount": "123.45",
+    "maxPercent": "100"
+  },
+  "edit": {
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseinvoice/1/edit/7",
+    "expectedBillFrom": "Kannan",
+    "expectedInvoiceNo": "345",
+    "expectedCostCenter": "Sivakasi"
+  },
+  "view": {
+    "unpaidViewUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchaseinvoice/1/view/2",
+    "paidViewUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchaseinvoice/1/view/7"
+  },
+  "list": {
+    "expectedColumns": [
+      "ID",
+      "COMPANY NAME",
+      "VENDOR NAME",
+      "TOTAL (INR)",
+      "PAID (INR)",
+      "PAID BY DEBIT NOTE (INR)",
+      "TOTAL (Customer Currency)",
+      "PAID (Customer Currency)",
+      "PAID BY CREDIT NOTE (Customer Currency)",
+      "INVOICE DATE",
+      "DUE DATE",
+      "STATUS",
+      "COST CENTER",
+      "ACTION"
+    ],
+    "nonExistentSearch": "NON_EXISTENT_INV_999999"
+  }
+}

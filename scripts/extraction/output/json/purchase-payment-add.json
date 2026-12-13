@@ -1,0 +1,700 @@
+{
+  "id": "purchase-payment-add",
+  "screenName": "Purchase Payment Add",
+  "group": "Purchase Payment",
+  "type": "add",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseAdvPayReceipt/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseAdvPayReceipt/1/add",
+  "verifiedBeta2": true,
+  "extractedAt": "2026-12-10T11:34:31.159Z",
+  "pageTitle": "Purchase | LBSCS",
+  "breadcrumbText": "",
+  "headings": [
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Purchase Payment Add",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Purchase Payment Add' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Customer Name *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Customer Name *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Accounts*",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Accounts*' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Payment Date *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Payment Date *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Currency*",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Currency*' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Amount *",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Amount *' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Mode*",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Mode*' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Category",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Category' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Prefix",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Prefix' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Receipt No",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Receipt No' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Comments",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Comments' })"
+    },
+    {
+      "tag": "h6",
+      "level": 6,
+      "role": "heading",
+      "text": "Pending Purchase Order",
+      "section": "main_content",
+      "locatorHint": "page.getByRole('heading', { name: 'Pending Purchase Order' })"
+    }
+  ],
+  "tableHeaders": [
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Purchase Order Date",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Purchase Order Date' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Code",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Code' })"
+    },
+    {
+      "tag": "th",
+      "role": "columnheader",
+      "text": "Amount",
+      "sortable": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'Amount' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "BACK",
+      "nearestHeading": "Purchase Payment Add",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+    },
+    {
+      "tag": "input",
+      "inputType": "text",
+      "role": "combobox",
+      "name": "Customer Details",
+      "nearestHeading": "Customer Name *",
+      "placeholder": "Customer Details",
+      "stableId": "autocomplete-customer_id",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('combobox', { name: 'Customer Details' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "",
+      "nearestHeading": "Accounts*",
+      "value": "Select Accounts",
+      "required": true,
+      "disabled": true,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Year",
+      "nearestHeading": "Payment Date *",
+      "stableId": ":rad:-year",
+      "groupLabel": "Payment Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Payment Date *' }).getByRole('spinbutton', { name: 'Year' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Month",
+      "nearestHeading": "Payment Date *",
+      "stableId": ":rad:-month",
+      "groupLabel": "Payment Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Payment Date *' }).getByRole('spinbutton', { name: 'Month' })"
+    },
+    {
+      "tag": "span",
+      "role": "spinbutton",
+      "name": "Day",
+      "nearestHeading": "Payment Date *",
+      "stableId": ":rad:-day",
+      "groupLabel": "Payment Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Payment Date *' }).getByRole('spinbutton', { name: 'Day' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Choose date",
+      "nearestHeading": "Payment Date *",
+      "groupLabel": "Payment Date *",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole-in-group",
+      "locatorHint": "page.getByRole('group', { name: 'Payment Date *' }).getByRole('button', { name: 'Choose date' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "",
+      "nearestHeading": "Currency*",
+      "value": "Select Currency",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+    },
+    {
+      "tag": "input",
+      "inputType": "number",
+      "role": "spinbutton",
+      "name": "Amount",
+      "nearestHeading": "Amount *",
+      "placeholder": "Amount",
+      "stableId": "text-field-amount",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('spinbutton', { name: 'Amount' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "",
+      "nearestHeading": "Mode*",
+      "value": "Select Payment Mode",
+      "required": true,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "",
+      "nearestHeading": "Category",
+      "value": "Select Category",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "",
+      "nearestHeading": "Prefix",
+      "value": "Select Prefix",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+    },
+    {
+      "tag": "input",
+      "inputType": "text",
+      "role": "textbox",
+      "name": "Receipt No",
+      "placeholder": "Receipt No",
+      "stableId": "text-field-adv_no",
+      "value": "",
+      "required": false,
+      "disabled": true,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('textbox', { name: 'Receipt No' })"
+    },
+    {
+      "tag": "textarea",
+      "role": "textbox",
+      "name": "Comments",
+      "placeholder": "Comments",
+      "stableId": "text-field-comments",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('textbox', { name: 'Comments' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "RESET",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "SAVE",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+    }
+  ],
+  "dateGroups": [
+    {
+      "groupLabel": "Payment Date *",
+      "valueText": "YYYY/ MM/ DD ​",
+      "parts": [
+        {
+          "name": "Year",
+          "value": "YYYY",
+          "locatorHint": "page.getByRole('group', { name: 'Payment Date *' }).getByRole('spinbutton', { name: 'Year' })"
+        },
+        {
+          "name": "Month",
+          "value": "MM",
+          "locatorHint": "page.getByRole('group', { name: 'Payment Date *' }).getByRole('spinbutton', { name: 'Month' })"
+        },
+        {
+          "name": "Day",
+          "value": "DD",
+          "locatorHint": "page.getByRole('group', { name: 'Payment Date *' }).getByRole('spinbutton', { name: 'Day' })"
+        }
+      ]
+    }
+  ],
+  "toasts": [],
+  "notes": [],
+  "dropdowns": [
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Customer Details",
+      "nearestHeading": "Customer Name *",
+      "stableId": "autocomplete-customer_id",
+      "currentValue": "",
+      "first10Options": [
+        {
+          "text": "CU130 Edit Seed Customer 81 9009690801 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU130 Edit Seed Customer 80 9004332301 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU048 Email Whatsapp 79 9999999002 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU130 Edit Seed Customer Double Click Edit Co 78 9996565307 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU124 Max Data Max Data Enterprises 20-2 9994926002 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU039 Secondary Phone 77 9994321515 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU105 Purchase Only 76 9995172306 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU038 Primary Phone 75 9994321515 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU104 Sales Only 74 9993211905 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU027 Future DOB 73 9991920113 Sivakasi",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 62,
+      "hasMoreThan10": true
+    },
+    {
+      "kind": "mui-select",
+      "name": "Currency*",
+      "nearestHeading": "Currency*",
+      "stableId": "",
+      "currentValue": "Select Currency",
+      "first10Options": [
+        {
+          "text": "Select",
+          "disabled": true
+        }
+      ],
+      "totalVisibleOptions": 1,
+      "hasMoreThan10": false
+    },
+    {
+      "kind": "mui-select",
+      "name": "Mode*",
+      "nearestHeading": "Mode*",
+      "stableId": "",
+      "currentValue": "Select Payment Mode",
+      "first10Options": [
+        {
+          "text": "Select",
+          "disabled": true
+        },
+        {
+          "text": "QR Code / UPI",
+          "disabled": false
+        },
+        {
+          "text": "Cheque",
+          "disabled": false
+        },
+        {
+          "text": "Cash",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 4,
+      "hasMoreThan10": false
+    },
+    {
+      "kind": "mui-select",
+      "name": "Category",
+      "nearestHeading": "Category",
+      "stableId": "",
+      "currentValue": "Select Category",
+      "first10Options": [
+        {
+          "text": "Select",
+          "disabled": true
+        },
+        {
+          "text": "Electricity Bills",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 2,
+      "hasMoreThan10": false
+    },
+    {
+      "kind": "mui-select",
+      "name": "Prefix",
+      "nearestHeading": "Prefix",
+      "stableId": "",
+      "currentValue": "Select Prefix",
+      "first10Options": [
+        {
+          "text": "Select",
+          "disabled": true
+        },
+        {
+          "text": "19",
+          "disabled": false
+        },
+        {
+          "text": "20",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 3,
+      "hasMoreThan10": false
+    }
+  ],
+  "conditionalObservations": {},
+  "vendorDependentObservations": {
+    "tested": false,
+    "reason": "No Bill From / Supplier / Vendor combobox detected on initial load."
+  },
+  "saveValidation": {
+    "tested": true,
+    "mode": "empty-form",
+    "clearedFields": [],
+    "beforeUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseAdvPayReceipt/1/add",
+    "afterUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchase/purchaseAdvPayReceipt/1/add",
+    "navigatedAway": false,
+    "unexpectedSaveSuccess": false,
+    "toasts": [],
+    "inlineErrors": [],
+    "invalidFields": [
+      {
+        "field": "Customer Details",
+        "message": ""
+      },
+      {
+        "field": "Amount",
+        "message": ""
+      }
+    ]
+  },
+  "inputProbes": [
+    {
+      "label": "Payment Date *",
+      "declaredType": "text",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        }
+      ]
+    },
+    {
+      "label": "Currency*",
+      "declaredType": "text",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        }
+      ]
+    },
+    {
+      "label": "Amount",
+      "declaredType": "number",
+      "stableId": "text-field-amount",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "5",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        }
+      ]
+    },
+    {
+      "label": "Mode*",
+      "declaredType": "text",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        }
+      ]
+    },
+    {
+      "label": "Category",
+      "declaredType": "text",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        }
+      ]
+    },
+    {
+      "label": "Prefix",
+      "declaredType": "text",
+      "stableId": "",
+      "probes": [
+        {
+          "input": "abc",
+          "reason": "letters",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "-5",
+          "reason": "negative sign",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        },
+        {
+          "input": "!@#$%",
+          "reason": "special chars",
+          "acceptedValue": "",
+          "nativeInvalid": false
+        }
+      ]
+    }
+  ]
+}

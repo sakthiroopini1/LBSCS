@@ -1,0 +1,62 @@
+Products
+Type: Master
+Depends On: HSN, Tax List, Tax Group
+Rules:
+1. In Sales Account dropdown select Sales A/c and Purchase Account dropdown select Purchase A/c
+2. Choose different HSN codes, Category, UOM and Tax for each product.
+3. A product can be Taxable, Non Taxable, Out of Scope, Non GST Supply
+4. If Non Taxable is chosen a mandatory field Exemption reason will be added
+5. When Has inventory Track Stock checkbox is chosen 2 mandatory checkbox will be shown - Opening Stock and Min Stock
+6. In Edit - Levels will be shown. Select either wholesale or retail and enter the price. 
+7. If Sales Price and Purchase Price is added Margin will be auto calculated or if Purchase Price and Margin is added Sales Price will be auto calculated.
+
+
+
+Products Add https://lbscsv2react.accozen.co.in/v2/#/product-service/product/1/add
+Products Edit https://lbscsv2react.accozen.co.in/v2/#/product-service/product/1/edit/54
+Products View https://lbscsv2react.accozen.co.in/v2/#/product/1/view/30
+Products List https://lbscsv2react.accozen.co.in/v2/#/product/list/page/1
+
+Services
+Services Add https://lbscsv2react.accozen.co.in/v2/#/product-service/service/1/add
+Services Edit https://lbscsv2react.accozen.co.in/v2/#/product-service/service/1/edit/55
+Services List https://lbscsv2react.accozen.co.in/v2/#/service/list/page/1
+
+UOM
+UOM List https://lbscsv2react.accozen.co.in/v2/#/uom/list/page/1
+UOM Add  https://lbscsv2react.accozen.co.in/v2/#/product-service/uom/1/add
+UOM Edit https://lbscsv2react.accozen.co.in/v2/#/product-service/uom/1/edit/20
+
+Bundle Configuration
+Bundle Configuration Add  https://lbscsv2react.accozen.co.in/v2/#/product-service/bundleconfig/1/add
+Bundle Configuration Edit https://lbscsv2react.accozen.co.in/v2/#/product-service/bundleconfig/1/edit/7
+Bundle Configuration List https://lbscsv2react.accozen.co.in/v2/#/bundleconfig/list/page/1
+
+HSN Code
+HSN Code Add https://lbscsv2react.accozen.co.in/v2/#/setting/hsncode/1/add
+HSN Code Edit https://lbscsv2react.accozen.co.in/v2/#/setting/hsncode/1/edit/4
+HSN Code List https://lbscsv2react.accozen.co.in/v2/#/hsncode/list/page/1
+
+Tax Group
+Tax Group Add  https://lbscsv2react.accozen.co.in/v2/#/setting/taxgroup/1/add
+Tax Group Edit https://lbscsv2react.accozen.co.in/v2/#/setting/taxgroup/1/edit/4
+Tax Group List https://lbscsv2react.accozen.co.in/v2/#/taxgroup/list/page/1
+
+Tax
+Tax Add https://lbscsv2react.accozen.co.in/v2/#/setting/tax/1/add
+Tax Edit https://lbscsv2react.accozen.co.in/v2/#/setting/tax/1/edit/7
+Tax List https://lbscsv2react.accozen.co.in/v2/#/tax/list/page/1
+ 
+Category
+Category Add  https://lbscsv2react.accozen.co.in/v2/#/product-service/category/1/add
+Category Edit https://lbscsv2react.accozen.co.in/v2/#/product-service/category/1/edit/16
+Category List https://lbscsv2react.accozen.co.in/v2/#/category/list/page/1
+
+Delivery Challan
+Delivery Challan Add  https://lbscsv2react.accozen.co.in/v2/#/product-service/deliverychallan/1/add
+Delivery Challan Edit https://lbscsv2react.accozen.co.in/v2/#/product-service/deliverychallan/1/edit/7
+Delivery Challan List https://lbscsv2react.accozen.co.in/v2/#/deliverychallan/list/page/1
+
+
+
+

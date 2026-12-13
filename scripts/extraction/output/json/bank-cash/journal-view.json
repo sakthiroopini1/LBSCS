@@ -1,0 +1,81 @@
+{
+  "id": "journal-view",
+  "screenName": "Journal View",
+  "group": "Journal",
+  "type": "view",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/transfer/1/view/72",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/transfer/1/view/72",
+  "status": "OK",
+  "issues": [],
+  "dom": {
+    "found": true,
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/transfer/1/view/72",
+    "pageTitle": "Journal | LBSCS",
+    "breadcrumbText": "",
+    "bodyTextLength": 411,
+    "headings": [
+      {
+        "tag": "h6",
+        "text": "Journal View"
+      }
+    ],
+    "tabs": [],
+    "tableHeaders": [],
+    "paginationText": "",
+    "interactiveControls": [
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "BACK",
+        "labelText": "",
+        "nearestHeading": "Journal View",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "stableNameAttr": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "BACK",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+      }
+    ],
+    "dateGroups": [],
+    "toasts": [],
+    "hasMain": true
+  },
+  "viewFields": [
+    "Journal View",
+    "BACK",
+    "Date",
+    "2026/11/07",
+    "From Account Name",
+    "Boi account - 42",
+    "To Account Name",
+    "Bank of America - 78",
+    "Description",
+    "Journal Transfer",
+    "Amount",
+    "200000.00",
+    "Payment Mode",
+    "Cash",
+    "Cost Center",
+    "Sivakasi"
+  ],
+  "dropdowns": [],
+  "listExtras": null,
+  "conditionalProbes": [],
+  "inputAnomalies": [],
+  "emptySaveValidation": null,
+  "screenshotPath": "scripts/extraction/output/screenshots/bank-cash/journal-view.png"
+}

@@ -1,0 +1,473 @@
+{
+  "screenName": "Stock Trace",
+  "screenNumber": 10,
+  "url": "https://lbscsv2react.accozen.co.in/v2/#/stocktrace/list/page/1",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/stocktrace/list/page/1",
+  "verifiedBeta2": true,
+  "pageTitle": "Stock Trace | LBSCS",
+  "breadcrumbText": "Stock Trace Result Based On To Date: 2026/12/08",
+  "extractedAt": "2026-12-08T10:19:50.502Z",
+  "headings": [],
+  "tableHeaders": [
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "ID",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'ID' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "PRODUCT NAME",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PRODUCT NAME' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "UPDATED BY",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'UPDATED BY' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "COST CENTER",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'COST CENTER' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "SKU",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'SKU' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "UOM NAME",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'UOM NAME' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "DESCRIPTION",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'DESCRIPTION' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "QUANTITY(+)",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'QUANTITY(+)' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "QUANTITY(-)",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'QUANTITY(-)' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "CURRENT STOCK",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'CURRENT STOCK' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open drawer",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open drawer' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "open more menu",
+      "disabled": false,
+      "section": "global_header",
+      "locatorHint": "page.getByRole('button', { name: 'open more menu' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Search",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Search' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Columns",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Columns' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "PRINT",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'PRINT' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "50",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('combobox', { name: '50' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Go to previous page",
+      "disabled": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Go to previous page' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "page 1",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'page 1' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Go to page 2",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Go to page 2' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Go to page 3",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Go to page 3' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Go to page 4",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Go to page 4' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Go to page 5",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Go to page 5' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Go to page 10",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Go to page 10' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Go to next page",
+      "disabled": false,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('button', { name: 'Go to next page' })"
+    }
+  ],
+  "expandedPanels": {
+    "searchFilterPanel": {
+      "trigger": "page.getByRole('button', { name: 'Search' })",
+      "headings": [],
+      "interactiveControls": [
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Year",
+          "id": ":r102:-year",
+          "disabled": false,
+          "section": "main_content",
+          "groupLabel": "From Date",
+          "locatorHint": "page.getByRole('group', { name: 'From Date' }).getByRole('spinbutton', { name: 'Year' })"
+        },
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Month",
+          "id": ":r102:-month",
+          "disabled": false,
+          "section": "main_content",
+          "groupLabel": "From Date",
+          "locatorHint": "page.getByRole('group', { name: 'From Date' }).getByRole('spinbutton', { name: 'Month' })"
+        },
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Day",
+          "id": ":r102:-day",
+          "disabled": false,
+          "section": "main_content",
+          "groupLabel": "From Date",
+          "locatorHint": "page.getByRole('group', { name: 'From Date' }).getByRole('spinbutton', { name: 'Day' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Choose date",
+          "disabled": false,
+          "section": "main_content",
+          "groupLabel": "From Date",
+          "locatorHint": "page.getByRole('group', { name: 'From Date' }).getByRole('button', { name: 'Choose date' })"
+        },
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Year",
+          "id": ":r107:-year",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('spinbutton', { name: 'Year' })"
+        },
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Month",
+          "id": ":r107:-month",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('spinbutton', { name: 'Month' })"
+        },
+        {
+          "tag": "span",
+          "role": "spinbutton",
+          "name": "Day",
+          "id": ":r107:-day",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('spinbutton', { name: 'Day' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Choose date, selected date is Dec 8, 2026",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('button', { name: 'Choose date, selected date is Dec 8, 2026' })"
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "role": "combobox",
+          "name": "Product Details",
+          "placeholder": "Product Details",
+          "id": "filter-product_id",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('combobox', { name: 'Product Details' })"
+        },
+        {
+          "tag": "div",
+          "role": "combobox",
+          "name": "All Cost Center",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('combobox', { name: 'All Cost Center' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Reset",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('button', { name: 'Reset' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Search",
+          "disabled": false,
+          "section": "main_content",
+          "locatorHint": "page.getByRole('button', { name: 'Search' })"
+        }
+      ]
+    },
+    "columnsPanel": {
+      "trigger": "page.getByRole('button', { name: 'Columns' })",
+      "containerRole": "tooltip",
+      "panelTitleText": "Customize Columns",
+      "headings": [],
+      "interactiveControls": [
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('tooltip').getByRole('button').first()"
+        },
+        {
+          "tag": "input",
+          "type": "search",
+          "role": "searchbox",
+          "name": "Search",
+          "placeholder": "Search",
+          "id": ":r10h:",
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('searchbox', { name: 'Search' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "ID",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'ID' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "PRODUCT NAME",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'PRODUCT NAME' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "UPDATED BY",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'UPDATED BY' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "COST CENTER",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'COST CENTER' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "SKU",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'SKU' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "UOM NAME",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'UOM NAME' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "DESCRIPTION",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'DESCRIPTION' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "QUANTITY(+)",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'QUANTITY(+)' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "QUANTITY(-)",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'QUANTITY(-)' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "CURRENT STOCK",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'CURRENT STOCK' })"
+        },
+        {
+          "tag": "input",
+          "type": "checkbox",
+          "role": "checkbox",
+          "name": "Show/Hide All",
+          "checked": true,
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('checkbox', { name: 'Show/Hide All' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Reset",
+          "disabled": false,
+          "section": "tooltip",
+          "locatorHint": "page.getByRole('button', { name: 'Reset' })"
+        }
+      ]
+    }
+  },
+  "toasts": [],
+  "notes": [
+    "No data row action button found on list screen."
+  ]
+}

@@ -1,0 +1,47 @@
+Bank and Cash
+
+Account
+Account List - https://lbscsv2react.accozen.co.in/v2/#/account/list/page/1
+
+Account Add - https://lbscsv2react.accozen.co.in/v2/#/bank-cash/account/1/add
+
+Account Edit - https://lbscsv2react.accozen.co.in/v2/#/bank-cash/account/1/edit/19
+
+Account Balance List - https://lbscsv2react.accozen.co.in/v2/#/accountbalance/list/page/1
+
+Expense List - https://lbscsv2react.accozen.co.in/v2/#/transexpense/list/page/1
+
+Expense Add - https://lbscsv2react.accozen.co.in/v2/#/expense/transexpense/1/add
+
+Expense View - https://lbscsv2react.accozen.co.in/v2/#/transexpense/1/view/451
+
+Journal View - https://lbscsv2react.accozen.co.in/v2/#/transfer/1/view/72
+
+Journal Add - https://lbscsv2react.accozen.co.in/v2/#/expense/transfer/1/add
+
+Journal List - https://lbscsv2react.accozen.co.in/v2/#/transfer/list/page/1
+
+Internal Bank List - https://lbscsv2react.accozen.co.in/v2/#/bank_transfer/list/page/1
+
+Internal Bank View - https://lbscsv2react.accozen.co.in/v2/#/bank_transfer/1/view/68
+
+Internal Bank Add - https://lbscsv2react.accozen.co.in/v2/#/expense/bank_transfer/1/add
+
+Debit Note List - https://lbscsv2react.accozen.co.in/v2/#/debitnote/list/page/1
+
+Debit Note Add - https://lbscsv2react.accozen.co.in/v2/#/expense/debitnote/1/add
+
+Debit Note View - https://lbscsv2react.accozen.co.in/v2/#/debitnote/1/view/46
+
+Credit Note Add - https://lbscsv2react.accozen.co.in/v2/#/expense/creditnote/1/add
+
+Credit Note View - https://lbscsv2react.accozen.co.in/v2/#/creditnote/1/view/149
+
+Credit Note List -https://lbscsv2react.accozen.co.in/v2/#/creditnote/list/page/1
+
+CoA List - https://lbscsv2react.accozen.co.in/v2/#/generalledger/list/page/1
+
+CoA Add - https://lbscsv2react.accozen.co.in/v2/#/expense/generalledger/1/add
+
+
+

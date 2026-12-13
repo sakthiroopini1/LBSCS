@@ -1,0 +1,902 @@
+{
+  "id": "products-add",
+  "screenName": "Products Add",
+  "group": "Products",
+  "type": "add",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/product-service/product/1/add",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/product-service/product/1/add",
+  "status": "OK",
+  "issues": [
+    "Empty SAVE showed no inline or toast validation text"
+  ],
+  "dom": {
+    "found": true,
+    "url": "https://lbscsv2react.accozen.co.in/v2/#/product-service/product/1/add",
+    "pageTitle": "LBSCS",
+    "breadcrumbText": "",
+    "bodyTextLength": 700,
+    "headings": [
+      {
+        "tag": "h6",
+        "text": "Product Add"
+      },
+      {
+        "tag": "h6",
+        "text": "Name *"
+      },
+      {
+        "tag": "h6",
+        "text": "SKU *"
+      },
+      {
+        "tag": "h6",
+        "text": "UOM*"
+      },
+      {
+        "tag": "h6",
+        "text": "Category"
+      },
+      {
+        "tag": "h6",
+        "text": "Supplier"
+      },
+      {
+        "tag": "h6",
+        "text": "Tax Preference*"
+      },
+      {
+        "tag": "h6",
+        "text": "Hsn/Legal Code *"
+      },
+      {
+        "tag": "h6",
+        "text": "MRP"
+      },
+      {
+        "tag": "h6",
+        "text": "Margin %"
+      },
+      {
+        "tag": "h6",
+        "text": "Purchase Price (Without Tax Amount) *"
+      },
+      {
+        "tag": "h6",
+        "text": "Sales Price (Without Tax Amount) *"
+      },
+      {
+        "tag": "h6",
+        "text": "Sales"
+      },
+      {
+        "tag": "h6",
+        "text": "Purchase"
+      },
+      {
+        "tag": "h6",
+        "text": "Has Inventory"
+      },
+      {
+        "tag": "h6",
+        "text": "Is Ecom"
+      },
+      {
+        "tag": "h6",
+        "text": "Distributor App Price Type"
+      },
+      {
+        "tag": "h6",
+        "text": "Is Online"
+      },
+      {
+        "tag": "h6",
+        "text": "Sales Account *"
+      },
+      {
+        "tag": "h6",
+        "text": "Purchase Account *"
+      },
+      {
+        "tag": "h6",
+        "text": "Description"
+      }
+    ],
+    "tabs": [],
+    "tableHeaders": [],
+    "paginationText": "",
+    "interactiveControls": [
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "BACK",
+        "labelText": "",
+        "nearestHeading": "Product Add",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "BACK",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'BACK' })"
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "inputType": "text",
+        "name": "Enter the Name",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter the Name",
+        "testId": "",
+        "stableId": "text-field-name",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter the Name' })"
+      },
+      {
+        "tag": "input",
+        "role": "textbox",
+        "inputType": "text",
+        "name": "Enter the SKU",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter the SKU",
+        "testId": "",
+        "stableId": "text-field-sku",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter the SKU' })"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Select UOM",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Select Category",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Select Supplier",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Select Supplier",
+        "testId": "",
+        "stableId": "autocomplete-manufacture_id",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Select Supplier' })"
+      },
+      {
+        "tag": "div",
+        "role": "combobox",
+        "inputType": "",
+        "name": "",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "Select Tax Preference",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "stable CSS",
+        "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Select HSN Code",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Select HSN Code",
+        "testId": "",
+        "stableId": "autocomplete-hsn_id",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Select HSN Code' })"
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "inputType": "number",
+        "name": "Enter the MRP",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter the MRP",
+        "testId": "",
+        "stableId": "text-field-mrp_price",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Enter the MRP' })"
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "inputType": "number",
+        "name": "Enter Margin Percentage",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter Margin Percentage",
+        "testId": "",
+        "stableId": "text-field-margin",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Enter Margin Percentage' })"
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "inputType": "number",
+        "name": "Purchase Price(Without Tax Amount)",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Purchase Price(Without Tax Amount)",
+        "testId": "",
+        "stableId": "text-field-purchase_price_w_tax",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Purchase Price(Without Tax Amount)' })"
+      },
+      {
+        "tag": "input",
+        "role": "spinbutton",
+        "inputType": "number",
+        "name": "Price(Without Tax Amount)",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Price(Without Tax Amount)",
+        "testId": "",
+        "stableId": "text-field-price_w_tax",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('spinbutton', { name: 'Price(Without Tax Amount)' })"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Select Sales Account",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Select Sales Account",
+        "testId": "",
+        "stableId": "autocomplete-sales_ledger_id",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Select Sales Account' })"
+      },
+      {
+        "tag": "input",
+        "role": "combobox",
+        "inputType": "text",
+        "name": "Select Purchase Account",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Select Purchase Account",
+        "testId": "",
+        "stableId": "autocomplete-purchase_ledger_id",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('combobox', { name: 'Select Purchase Account' })"
+      },
+      {
+        "tag": "textarea",
+        "role": "textbox",
+        "inputType": "textarea",
+        "name": "Enter the Description",
+        "labelText": "",
+        "nearestHeading": "​",
+        "groupLabel": "",
+        "placeholder": "Enter the Description",
+        "testId": "",
+        "stableId": "text-field-description",
+        "required": false,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('textbox', { name: 'Enter the Description' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "RESET",
+        "labelText": "",
+        "nearestHeading": "Name *",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "RESET",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'RESET' })"
+      },
+      {
+        "tag": "button",
+        "role": "button",
+        "inputType": "button",
+        "name": "SAVE",
+        "labelText": "",
+        "nearestHeading": "Name *",
+        "groupLabel": "",
+        "placeholder": "",
+        "testId": "",
+        "stableId": "",
+        "required": true,
+        "disabled": false,
+        "readOnly": false,
+        "defaultValue": "SAVE",
+        "min": null,
+        "max": null,
+        "maxLength": null,
+        "inTable": false,
+        "colIndex": null,
+        "columnHeader": "",
+        "unlabelledCell": false,
+        "locatorPriority": "getByRole",
+        "locatorHint": "page.getByRole('button', { name: 'SAVE' })"
+      }
+    ],
+    "dateGroups": [],
+    "toasts": [],
+    "hasMain": true
+  },
+  "dropdowns": [
+    {
+      "kind": "mui-select",
+      "name": "UOM*",
+      "nearestHeading": "UOM*",
+      "currentValue": "Select UOM",
+      "options": [
+        {
+          "text": "Select UOM",
+          "disabled": true
+        },
+        {
+          "text": "Box_2917",
+          "disabled": false
+        },
+        {
+          "text": "EditUom_3120_1",
+          "disabled": false
+        },
+        {
+          "text": "Pkts_3732",
+          "disabled": false
+        },
+        {
+          "text": "Note_3718",
+          "disabled": false
+        },
+        {
+          "text": "UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU",
+          "disabled": false
+        },
+        {
+          "text": "123_278",
+          "disabled": false
+        },
+        {
+          "text": "Trim_0596",
+          "disabled": false
+        },
+        {
+          "text": "Kg",
+          "disabled": false
+        },
+        {
+          "text": "Ton_1963",
+          "disabled": false
+        },
+        {
+          "text": "Kg_2412",
+          "disabled": false
+        },
+        {
+          "text": "Kg",
+          "disabled": false
+        },
+        {
+          "text": "A@k",
+          "disabled": false
+        },
+        {
+          "text": "Ton",
+          "disabled": false
+        },
+        {
+          "text": "PCS",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 16,
+      "hasMore": true
+    },
+    {
+      "kind": "mui-select",
+      "name": "Category",
+      "nearestHeading": "Category",
+      "currentValue": "Select Category",
+      "options": [
+        {
+          "text": "Select Category",
+          "disabled": true
+        },
+        {
+          "text": "@#$%_227",
+          "disabled": false
+        },
+        {
+          "text": "CatEdit_6277_Spares",
+          "disabled": false
+        },
+        {
+          "text": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+          "disabled": false
+        },
+        {
+          "text": "DblCat_8619",
+          "disabled": false
+        },
+        {
+          "text": "FlagsCat_0112",
+          "disabled": false
+        },
+        {
+          "text": "Fuel_3671",
+          "disabled": false
+        },
+        {
+          "text": "Milk Products",
+          "disabled": false
+        },
+        {
+          "text": "Spare Parts",
+          "disabled": false
+        },
+        {
+          "text": "Spare Parts",
+          "disabled": false
+        },
+        {
+          "text": "spare parts",
+          "disabled": false
+        },
+        {
+          "text": "Vehicle Spare",
+          "disabled": false
+        },
+        {
+          "text": "Vehicle Spare 2463",
+          "disabled": false
+        },
+        {
+          "text": "Vehicle Spare 3462",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 14,
+      "hasMore": false
+    },
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Select Supplier",
+      "nearestHeading": "Supplier",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "CU130 Edit Seed Customer 81 9009690801 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU130 Edit Seed Customer 80 9004332301 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU048 Email Whatsapp 79 9999999002 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU124 Max Data 2 9994926002 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU039 Secondary Phone 77 9994321515 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU105 Purchase Only 76 9995172306 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU038 Primary Phone 75 9994321515 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU027 Future DOB 73 9991920113 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU025 Past DOB 72 9990342612 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU096 Same Address 71 9990049603 Sivakasi 626123",
+          "disabled": false
+        },
+        {
+          "text": "CU087 Fin Cust 70 9989917904 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU021 With Prefix 1 9988325211 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU073 FSSAI Cust 69 9988303503 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU090 No Shipping 68 9987448102 Sivakasi",
+          "disabled": false
+        },
+        {
+          "text": "CU020 No Prefix 67 9986784010 Sivakasi",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 52,
+      "hasMore": true
+    },
+    {
+      "kind": "mui-select",
+      "name": "Tax Preference*",
+      "nearestHeading": "Tax Preference*",
+      "currentValue": "Select Tax Preference",
+      "options": [
+        {
+          "text": "Select Tax Preference",
+          "disabled": true
+        },
+        {
+          "text": "Select",
+          "disabled": false
+        },
+        {
+          "text": "Non Taxable",
+          "disabled": false
+        },
+        {
+          "text": "Taxable",
+          "disabled": false
+        },
+        {
+          "text": "Out of Scope",
+          "disabled": false
+        },
+        {
+          "text": "Non-GST Supply",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 6,
+      "hasMore": false
+    },
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Select HSN Code",
+      "nearestHeading": "Hsn/Legal Code *",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "9876",
+          "disabled": false
+        },
+        {
+          "text": "8708",
+          "disabled": false
+        },
+        {
+          "text": "9204",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 3,
+      "hasMore": false
+    },
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Select Sales Account",
+      "nearestHeading": "Sales Account *",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "Sales A/C",
+          "disabled": false
+        },
+        {
+          "text": "Purchase Sales Discount",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 2,
+      "hasMore": false
+    },
+    {
+      "kind": "autocomplete-combobox",
+      "name": "Select Purchase Account",
+      "nearestHeading": "Purchase Account *",
+      "currentValue": "",
+      "options": [
+        {
+          "text": "Purchase A/C",
+          "disabled": false
+        },
+        {
+          "text": "Sales Discount",
+          "disabled": false
+        },
+        {
+          "text": "Operating Expenses",
+          "disabled": false
+        },
+        {
+          "text": "Employee Salary",
+          "disabled": false
+        }
+      ],
+      "totalVisibleOptions": 4,
+      "hasMore": false
+    }
+  ],
+  "listExtras": null,
+  "conditionalProbes": [
+    {
+      "probe": "Track Stock checkbox toggled",
+      "revealedFields": [
+        {
+          "name": "Opening Stock",
+          "required": false,
+          "role": "spinbutton"
+        },
+        {
+          "name": "Min Stock",
+          "required": false,
+          "role": "spinbutton"
+        }
+      ]
+    }
+  ],
+  "inputAnomalies": [],
+  "emptySaveValidation": {
+    "tested": true,
+    "urlAfterSave": "https://lbscsv2react.accozen.co.in/v2/#/product-service/product/1/add",
+    "toasts": [],
+    "inlineErrors": [],
+    "invalidFields": [
+      {
+        "field": "Enter the Name",
+        "message": ""
+      },
+      {
+        "field": "Enter the SKU",
+        "message": ""
+      },
+      {
+        "field": "Select HSN Code",
+        "message": ""
+      },
+      {
+        "field": "Purchase Price(Without Tax Amount)",
+        "message": ""
+      },
+      {
+        "field": "Price(Without Tax Amount)",
+        "message": ""
+      },
+      {
+        "field": "Select Sales Account",
+        "message": ""
+      },
+      {
+        "field": "Select Purchase Account",
+        "message": ""
+      }
+    ]
+  },
+  "screenshotPath": "extraction/screenshots/product-service/products-add.png"
+}

@@ -1,0 +1,396 @@
+{
+  "id": "purchase-payment-return-list",
+  "screenName": "Purchase Payment Return List",
+  "group": "Purchase Payment Return",
+  "type": "list",
+  "requestedUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchasepaymentreturn/list/page/1",
+  "finalUrl": "https://lbscsv2react.accozen.co.in/v2/#/purchasepaymentreturn/list/page/1",
+  "verifiedBeta2": true,
+  "extractedAt": "2026-12-10T11:34:50.643Z",
+  "pageTitle": "Purchase Payment Return | LBSCS",
+  "breadcrumbText": "Purchase Payment Return",
+  "headings": [],
+  "tableHeaders": [
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "COMPANY",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'COMPANY' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "CUSTOMER",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'CUSTOMER' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "PREFIX",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PREFIX' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "RETURN AMOUNT (INR)",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'RETURN AMOUNT (INR)' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "DATE",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'DATE' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "ACCOUNT",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'ACCOUNT' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "PAYMENT MODE",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'PAYMENT MODE' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "VOUCHER TYPE",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'VOUCHER TYPE' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "CREATED BY",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'CREATED BY' })"
+    },
+    {
+      "tag": "div",
+      "role": "columnheader",
+      "text": "ACTION",
+      "sortable": true,
+      "section": "main_content",
+      "locatorHint": "page.getByRole('columnheader', { name: 'ACTION' })"
+    }
+  ],
+  "interactiveControls": [
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Search",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'Search' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "+ Add New",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: '+ Add New' })"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "Columns",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "getByRole",
+      "locatorHint": "page.getByRole('button', { name: 'Columns' })"
+    },
+    {
+      "tag": "div",
+      "role": "combobox",
+      "name": "",
+      "value": "50",
+      "required": false,
+      "disabled": false,
+      "readOnly": false,
+      "section": "main_content",
+      "locatorStrategy": "css",
+      "locatorHint": "page.locator('div.MuiSelect-select.MuiSelect-outlined')"
+    },
+    {
+      "tag": "button",
+      "role": "button",
+      "name": "",
+      "context": "Row action menu trigger (1 per table row; 5 visible buttons)",
+      "disabled": false,
+      "section": "main_content",
+      "locatorStrategy": "row-action",
+      "locatorHint": "page.getByRole('row').getByRole('button').last()"
+    }
+  ],
+  "dateGroups": [],
+  "toasts": [],
+  "notes": [],
+  "expandedPanels": {
+    "searchFilterPanel": {
+      "trigger": "page.getByRole('button', { name: 'Search' }).first()",
+      "interactiveControls": [
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Search",
+          "value": "",
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "main_content",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('button', { name: 'Search' })"
+        }
+      ]
+    },
+    "columnsPanel": {
+      "trigger": "page.getByRole('button', { name: 'Columns' })",
+      "interactiveControls": [
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "value": "",
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "css",
+          "locatorHint": "page.locator('button.MuiButtonBase-root.MuiIconButton-root')"
+        },
+        {
+          "tag": "input",
+          "inputType": "search",
+          "role": "searchbox",
+          "name": "Search",
+          "placeholder": "Search",
+          "value": "",
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('searchbox', { name: 'Search' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "COMPANY",
+          "nameAttr": "company_name",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'COMPANY' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "CUSTOMER",
+          "nearestHeading": "COMPANY",
+          "nameAttr": "fname",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'CUSTOMER' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "PREFIX",
+          "nearestHeading": "COMPANY",
+          "nameAttr": "prefix",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'PREFIX' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "RETURN AMOUNT (INR)",
+          "nearestHeading": "COMPANY",
+          "nameAttr": "amount",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'RETURN AMOUNT (INR)' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "DATE",
+          "nearestHeading": "COMPANY",
+          "nameAttr": "date",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'DATE' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "ACCOUNT",
+          "nearestHeading": "COMPANY",
+          "nameAttr": "account",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'ACCOUNT' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "PAYMENT MODE",
+          "nearestHeading": "COMPANY",
+          "nameAttr": "payment_mode",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'PAYMENT MODE' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "VOUCHER TYPE",
+          "nearestHeading": "COMPANY",
+          "nameAttr": "voucher_type",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'VOUCHER TYPE' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "CREATED BY",
+          "nearestHeading": "COMPANY",
+          "nameAttr": "created_by_user",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'CREATED BY' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "ACTION",
+          "nearestHeading": "COMPANY",
+          "nameAttr": "action",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'ACTION' })"
+        },
+        {
+          "tag": "input",
+          "inputType": "checkbox",
+          "role": "checkbox",
+          "name": "Show/Hide All",
+          "nameAttr": "Show/Hide All",
+          "checked": true,
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('checkbox', { name: 'Show/Hide All' })"
+        },
+        {
+          "tag": "button",
+          "role": "button",
+          "name": "Reset",
+          "nearestHeading": "Show/Hide All",
+          "value": "",
+          "required": false,
+          "disabled": false,
+          "readOnly": false,
+          "section": "tooltip",
+          "locatorStrategy": "getByRole",
+          "locatorHint": "page.getByRole('tooltip').getByRole('button', { name: 'Reset' })"
+        }
+      ]
+    },
+    "rowActionMenu": {
+      "trigger": "Row action button in ACTION column",
+      "interactiveControls": [
+        {
+          "tag": "a",
+          "role": "menuitem",
+          "name": "View",
+          "locatorHint": "page.getByRole('menuitem', { name: 'View' })"
+        }
+      ]
+    }
+  },
+  "dialogs": []
+}

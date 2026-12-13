@@ -1,0 +1,37 @@
+{
+  "positive": {
+    "name": "QA Auto Product",
+    "skuPrefix": "QA-PRD-",
+    "salesAccount": "Sales A/C",
+    "purchaseAccount": "Purchase A/C",
+    "taxPreferenceTaxable": "Taxable",
+    "taxPreferenceNonTaxable": "Non Taxable",
+    "taxPreferenceOutOfScope": "Out of Scope",
+    "taxPreferenceNonGst": "Non-GST Supply",
+    "exemptionReason": "Exempted agricultural item",
+    "mrp": "250.00",
+    "purchasePrice": "100",
+    "salesPrice": "150",
+    "expectedMarginFor100And150": "50",
+    "marginToTest": "25",
+    "expectedSalesFor100And25Margin": "125",
+    "openingStock": "10",
+    "minStock": "2",
+    "description": "Created by Playwright automation"
+  },
+  "edit": {
+    "wholesalePrice": "120",
+    "retailPrice": "150",
+    "updatedDescription": "Updated product description"
+  },
+  "negative": {
+    "nonNumericPrice": "abc!@#",
+    "negativePrice": "-5",
+    "nonExistentSearch": "ZZZ_NO_SUCH_PRODUCT_999"
+  },
+  "edge": {
+    "spacedName": "  QA Spaced Product  ",
+    "specialCharsName": "Prod_@#$_100%",
+    "longText": "LongProductName_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890_1234567890"
+  }
+}
