@@ -1,0 +1,24 @@
+{
+  "projectSlug": "lbscs-beta-2",
+  "projectName": "LBSCS Beta 2.0",
+  "description": "Unified E2E, Performance & UI/UX QC suite for LBSCS Beta 2.0",
+  "defaultEnvironment": "Beta",
+  "defaultRelease": "v2.0 Beta",
+  "defaultBuildVersion": "2.0.0-beta",
+  "defaultStagingUrl": "https://lbscsv2react.accozen.co.in/v2/#/",
+  "defaultGitBranch": "local",
+  "resultsFile": "test-results/full-run.json",
+  "auditPerformanceFile": "audit/audit-raw-data.json",
+  "auditUiUxFile": "audit/ui-ux-audit-data.json",
+  "knownBugsFile": "docs/testcases/known_bugs.md",
+  "modules": {
+    "product-service": "Product & Service",
+    "inventory": "Inventory",
+    "purchase-readonly": "Purchase",
+    "purchase-mutating": "Purchase",
+    "sales": "Sales",
+    "bank-cash": "Bank & Cash",
+    "cross-module": "Cross-Module",
+    "shared": "Shared Validation"
+  }
+}
